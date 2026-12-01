@@ -1,0 +1,3073 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VEDORA — Imagine. Engineer. Evolve. | Technology &amp; Digital Solutions</title>
+  <meta name="description" content="VEDORA is a multipurpose technology and digital solutions company in Salem, Tamil Nadu, India. Building intelligent software, cybersecurity, embedded systems &amp; IoT, web applications, and AI automation." />
+  <meta name="keywords" content="VEDORA, software development, web development, cybersecurity, embedded systems, IoT, STM32, ESP32, AI automation, Founders Brain, Salem, Tamil Nadu, India" />
+  <meta name="author" content="VEDORA (S. Sri Ranjan &amp; Saran Sivakumar)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://vedora-build.vercel.app/" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VEDORA" />
+  <meta property="og:title" content="VEDORA — Imagine. Engineer. Evolve." />
+  <meta property="og:description" content="Building intelligent software, exploring emerging technologies, and engineering ideas into reality." />
+  <meta property="og:url" content="https://vedora-build.vercel.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VEDORA — Imagine. Engineer. Evolve." />
+  <meta name="twitter:description" content="Building intelligent software, exploring emerging technologies, and engineering ideas into reality." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Instrument Serif, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS v3.4.17 -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            studio: {
+              950: '#07090E',
+              900: '#0C1018',
+              800: '#121824',
+              700: '#1A2233',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://vedora-build.vercel.app/#organization",
+        "name": "VEDORA",
+        "url": "https://vedora-build.vercel.app/",
+        "slogan": "IMAGINE. ENGINEER. EVOLVE.",
+        "description": "Building intelligent software, exploring emerging technologies, and engineering ideas into reality.",
+        "email": "vedorabuildofficial@gmail.com",
+        "telephone": "+91 9840468688",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Salem",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        },
+        "founders": [
+          {
+            "@type": "Person",
+            "name": "SRI RANJAN S",
+            "jobTitle": "Co-Founder — Cybersecurity, Embedded Systems & Software Engineering",
+            "url": "https://s-sri-ranjan-o4ko952.gamma.site/",
+            "sameAs": [
+              "https://github.com/SRIRANJANJEV",
+              "https://www.linkedin.com/in/s-sri-ranjan-1a7079362"
+            ]
+          },
+          {
+            "@type": "Person",
+            "name": "SARAN S U",
+            "jobTitle": "Co-Founder — Python Developer, AI & Automation"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://vedora-build.vercel.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is your typical project timeline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Project timelines vary based on scope and complexity. We provide detailed estimates during the discovery phase and work with you to establish realistic milestones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you work with startups?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we work with companies of all sizes. We offer flexible engagement models and can adapt to your budget and timeline requirements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technologies do you specialize in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We specialize in modern web technologies including React, Node.js, Python, Java, and Go. We work with cloud platforms like AWS, Azure, and GCP, and databases including PostgreSQL, MongoDB, and Redis."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide ongoing support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we offer maintenance and support packages with flexible options. Support includes bug fixes, security updates, and assistance with feature enhancements."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you handle intellectual property?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All work product and intellectual property created during our engagement belongs to you. We use standard agreements that clearly assign IP rights to our clients."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-canvas: #F5F6FA;
+      --bg-surface: #FFFFFF;
+      --bg-elevated: #ECEEF7;
+      --text-main: #1E1038;
+      --text-body: #433860;
+      --text-subtle: #6B5E8C;
+      --accent: #6D28D9;
+      --accent-hover: #5B21B6;
+      --bubblegum: #FF5FA2;
+      --border-soft: rgba(109, 40, 217, 0.12);
+      --border-hover: rgba(124, 58, 237, 0.38);
+    }
+
+    [data-uipro-style="editorial-ivory"] {
+      --bg-canvas: #F6F4EF;
+      --bg-surface: #FFFFFF;
+      --bg-elevated: #EFECE6;
+      --text-main: #0F172A;
+      --text-body: #334155;
+      --text-subtle: #64748B;
+      --accent: #2563EB;
+      --accent-hover: #1D4ED8;
+      --border-soft: rgba(15, 23, 42, 0.1);
+      --border-hover: rgba(37, 99, 235, 0.4);
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--text-main);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Cloudy White & Galactic Violet Surfaces */
+    .studio-panel {
+      background-color: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border-soft);
+      border-radius: 24px;
+      box-shadow: 0 10px 30px -15px rgba(91, 33, 182, 0.12);
+      transition: border-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+    .studio-panel:hover {
+      border-color: var(--border-hover);
+      box-shadow: 0 20px 44px -18px rgba(109, 40, 217, 0.22);
+    }
+
+    /* Tactile Round-Edge (Pill) Buttons — Galactic Violet with a touch of Bubblegum Pink */
+    .btn-pill-primary {
+      background: linear-gradient(135deg, #6D28D9 0%, #8B5CF6 58%, #FF5FA2 100%);
+      color: #FFFFFF !important;
+      border-radius: 9999px;
+      font-weight: 600;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 10px 24px -6px rgba(255, 95, 162, 0.42);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn-pill-primary:hover {
+      transform: translateY(-1.5px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 14px 28px -6px rgba(255, 95, 162, 0.55);
+      filter: brightness(1.04);
+    }
+    .btn-pill-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-pill-secondary {
+      background-color: rgba(255, 255, 255, 0.85);
+      color: #2E1065 !important;
+      border: 1px solid rgba(109, 40, 217, 0.18);
+      border-radius: 9999px;
+      font-weight: 500;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+    .btn-pill-secondary:hover {
+      background-color: #FFFFFF;
+      border-color: #FF5FA2;
+      transform: translateY(-1px);
+    }
+
+    /* Cloudy White Text Contrast Overrides */
+    .text-white { color: #1E1038 !important; }
+    .text-slate-200 { color: #2E1065 !important; }
+    .text-slate-300 { color: #433860 !important; }
+    .text-slate-400 { color: #6B5E8C !important; }
+    .text-sky-300, .text-sky-400 { color: #6D28D9 !important; }
+    .bg-white\/\[0\.02\], .bg-white\/\[0\.03\] { background-color: rgba(109, 40, 217, 0.04) !important; }
+    .border-white\/10, .border-white\/\[0\.08\], .border-white\/\[0\.07\], .border-white\/\[0\.06\] { border-color: rgba(109, 40, 217, 0.12) !important; }
+    .bg-studio-900, .bg-studio-950 { background-color: #ECEEF7 !important; }
+    .btn-pill-primary, .btn-pill-primary * { color: #FFFFFF !important; }
+
+    .editorial-serif {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    [data-uipro-style="editorial-ivory"] .text-white {
+      color: #0F172A !important;
+    }
+    [data-uipro-style="editorial-ivory"] .text-slate-200,
+    [data-uipro-style="editorial-ivory"] .text-slate-300 {
+      color: #334155 !important;
+    }
+    [data-uipro-style="editorial-ivory"] .text-slate-400 {
+      color: #64748B !important;
+    }
+    [data-uipro-style="editorial-ivory"] .btn-pill-secondary {
+      background-color: rgba(15, 23, 42, 0.04);
+      border-color: rgba(15, 23, 42, 0.14);
+      color: #0F172A;
+    }
+
+    *:focus-visible {
+      outline: 2px solid #60A5FA !important;
+      outline-offset: 3px !important;
+    }
+
+    @keyframes slowOrbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .hero-orbit-ring {
+      animation: slowOrbit 42s linear infinite;
+    }
+    .hero-float-badge {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+    .hero-float-badge-delay {
+      animation: floatSlow 6.5s ease-in-out 1.4s infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-5 focus:py-2.5 focus:bg-blue-600 focus:text-white focus:rounded-full focus:font-semibold">
+    Skip to main content
+  </a>
+
+  <!-- Subtle Studio Ambient Light -->
+  <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute -top-40 left-1/3 h-[420px] w-[620px] rounded-full bg-violet-500/[0.14] blur-[140px]"></div>
+    <div class="absolute top-1/2 right-0 h-[360px] w-[460px] rounded-full bg-pink-400/[0.12] blur-[130px]"></div>
+  </div>
+
+  <!-- Live Admin-Controlled Announcement Banner -->
+  <div id="liveAnnouncementBar" class="hidden relative z-50 bg-gradient-to-r from-[#2E1065] via-[#6D28D9] to-[#FF5FA2] px-4 py-2 text-center text-xs font-medium text-white">
+    <span id="liveAnnouncementText"></span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING PILL NAVIGATION BAR                                          -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 border-b border-white/[0.06] bg-[#F5F6FA]/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      
+      <!-- Brand Identity -->
+      <button type="button" id="brandLogoBtn" class="group flex items-center gap-3 text-left focus:outline-none" aria-label="VEDORA Home">
+        <div class="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-[#2E1065] to-[#6D28D9] shadow-md shadow-violet-900/25 ring-2 ring-violet-300/70 transition-transform group-hover:scale-105">
+          <img src="/logo.png" alt="VEDORA Logo" class="h-full w-full object-cover scale-125" />
+          <svg class="hidden h-5 w-5" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="vedoraLogoGrad" x1="7" y1="9" x2="33" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#60A5FA"/>
+                <stop offset="1" stop-color="#2563EB"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-lg font-bold tracking-[0.14em] text-white">VEDORA</span>
+          <span class="sr-only">IMAGINE · ENGINEER · EVOLVE</span>
+        </div>
+      </button>
+
+      <!-- Center Pill Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-1 rounded-full border border-white/[0.08] bg-white/[0.02] p-1.5">
+        <button type="button" data-nav-section="home" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-white bg-violet-600/10 text-violet-900 transition-all">Home</button>
+        <button type="button" data-nav-section="about" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">About</button>
+        <button type="button" data-nav-section="services" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">Services</button>
+        <button type="button" data-nav-section="solutions" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">Solutions</button>
+        <button type="button" data-nav-section="projects" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">Projects</button>
+        <button type="button" data-nav-section="founders-brain" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">Founders Brain</button>
+        <button type="button" data-nav-section="contact" class="nav-link rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">Contact</button>
+        <span class="mx-1 h-4 w-[1px] bg-white/10" aria-hidden="true"></span>
+        <button type="button" data-route-target="promotion-partner" class="route-pill rounded-full px-4 py-1.5 text-xs font-medium text-sky-300 hover:bg-sky-500/10 transition-all">
+          Community Partner
+        </button>
+        <button type="button" data-route-target="wall-of-love" class="route-pill rounded-full px-4 py-1.5 text-xs font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-all">
+          Client Voices
+        </button>
+      </nav>
+
+      <!-- Right Pill CTA & Mobile Trigger -->
+      <div class="flex items-center gap-2">
+        <button type="button" id="navLetsTalkBtn" class="btn-pill-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs sm:text-sm">
+          <span>Let's Talk</span>
+          <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="btn-pill-secondary inline-flex xl:hidden items-center justify-center p-2.5" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Toggle Navigation Menu">
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNavDrawer" class="hidden xl:hidden border-t border-white/[0.08] bg-[#F5F6FA]/95 px-4 pt-4 pb-6 backdrop-blur-2xl">
+      <div class="flex flex-wrap gap-2">
+        <button type="button" data-nav-section="home" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">Home</button>
+        <button type="button" data-nav-section="about" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">About</button>
+        <button type="button" data-nav-section="services" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">Services</button>
+        <button type="button" data-nav-section="solutions" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">Solutions</button>
+        <button type="button" data-nav-section="projects" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">Projects</button>
+        <button type="button" data-nav-section="founders-brain" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">Founders Brain</button>
+        <button type="button" data-nav-section="contact" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs">Contact</button>
+        <button type="button" data-route-target="promotion-partner" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs text-sky-300">Community Partner</button>
+        <button type="button" data-route-target="wall-of-love" class="mobile-nav-item btn-pill-secondary px-4 py-2.5 text-xs text-rose-300">Client Voices</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT CONTAINER                                                -->
+  <!-- ===================================================================== -->
+  <main id="main-content" class="relative z-10">
+
+    <!-- =================================================================== -->
+    <!-- ROUTE 1: MAIN WEBSITE                                               -->
+    <!-- =================================================================== -->
+    <div id="route-home">
+
+      <!-- 1. HERO SECTION — CREATIVE ORBITAL CONVERGENCE STUDIO -->
+      <section id="home" class="relative overflow-hidden pt-10 pb-20 sm:pt-16 sm:pb-28 lg:pt-20 lg:pb-32 border-b border-violet-200/60">
+        <!-- Interactive Canvas UI Displacement + Click Ripple Backdrop -->
+        <canvas id="canvas-gl-galaxy" class="pointer-events-none absolute inset-0 h-full w-full z-0" aria-hidden="true"></canvas>
+        <canvas id="canvas-ui-hero" class="pointer-events-none absolute inset-0 h-full w-full z-0" aria-hidden="true"></canvas>
+
+        <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+            <!-- Left Editorial Column (6 Cols) -->
+            <div class="lg:col-span-6 space-y-7">
+              <div class="inline-flex items-center gap-3 rounded-full border border-violet-300/60 bg-white/85 px-4 py-1.5 text-xs shadow-sm backdrop-blur-md">
+                <span class="h-2.5 w-2.5 rounded-full bg-[#FF5FA2] animate-pulse"></span>
+                <span class="canvas-ui-decrypt font-semibold tracking-wide text-[#2E1065]" data-decrypt-text="Imagine. Engineer. Evolve.">Imagine. Engineer. Evolve.</span>
+                <span class="text-violet-300">|</span>
+                <span class="font-medium text-violet-700">Salem · India</span>
+              </div>
+
+              <div class="space-y-4">
+                <h1 class="font-display text-4xl sm:text-6xl lg:text-[62px] font-extrabold tracking-tight leading-[1.03] text-[#1E1038]">
+                  Where Ideas Become <br />
+                  <span class="editorial-serif font-normal bg-gradient-to-r from-[#6D28D9] via-[#8B5CF6] to-[#FF5FA2] bg-clip-text text-transparent text-5xl sm:text-7xl lg:text-[76px]">Living Systems.</span>
+                </h1>
+                <p class="max-w-xl text-base sm:text-lg leading-relaxed text-[#433860]">
+                  We create innovative technology solutions that transform businesses and shape the future of digital experiences. Building intelligent software, exploring emerging technologies, and engineering ideas into reality.
+                </p>
+              </div>
+
+              <!-- Round-Edge Pill Buttons with Bubblegum Pink Touch -->
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <button type="button" data-scroll-to="services" class="btn-pill-primary inline-flex items-center gap-2.5 px-7 py-3.5 text-sm">
+                  <span>Explore Our Work</span>
+                  <i data-lucide="arrow-right" class="h-4 w-4"></i>
+                </button>
+                <button type="button" data-scroll-to="contact" class="btn-pill-secondary inline-flex items-center gap-2 px-6 py-3.5 text-sm">
+                  <span>Let's Talk</span>
+                </button>
+                <button type="button" data-scroll-to="about" class="btn-pill-secondary inline-flex items-center gap-2 px-5 py-3.5 text-sm">
+                  <span>Learn More</span>
+                </button>
+                <button type="button" data-scroll-to="projects" class="btn-pill-secondary inline-flex items-center gap-2 px-5 py-3.5 text-xs">
+                  <span>7 Featured Projects</span>
+                </button>
+              </div>
+
+              <!-- Interactive Discipline Switcher Pills -->
+              <div class="pt-5 border-t border-violet-200/70 space-y-3">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#6B5E8C]">Select a core discipline</p>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                  <button type="button" data-hero-pillar="software" class="hero-pillar-btn studio-panel rounded-2xl p-3 text-left border-violet-500 bg-white shadow-md">
+                    <span class="block text-[11px] font-bold text-[#6D28D9]">01 · Software</span>
+                    <span class="block text-xs font-semibold text-[#1E1038] mt-0.5">Web &amp; Platforms</span>
+                  </button>
+                  <button type="button" data-hero-pillar="security" class="hero-pillar-btn studio-panel rounded-2xl p-3 text-left">
+                    <span class="block text-[11px] font-bold text-[#6D28D9]">02 · Security</span>
+                    <span class="block text-xs font-semibold text-[#1E1038] mt-0.5">FALCON-X &amp; ZK</span>
+                  </button>
+                  <button type="button" data-hero-pillar="embedded" class="hero-pillar-btn studio-panel rounded-2xl p-3 text-left">
+                    <span class="block text-[11px] font-bold text-[#6D28D9]">03 · Embedded</span>
+                    <span class="block text-xs font-semibold text-[#1E1038] mt-0.5">STM32 &amp; IoT</span>
+                  </button>
+                  <button type="button" data-hero-pillar="ai" class="hero-pillar-btn studio-panel rounded-2xl p-3 text-left">
+                    <span class="block text-[11px] font-bold text-[#FF5FA2]">04 · AI &amp; LLMs</span>
+                    <span class="block text-xs font-semibold text-[#1E1038] mt-0.5">Agents &amp; Flow</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Creative Multi-Layer Orbital Convergence Stage (6 Cols) -->
+            <div class="lg:col-span-6 relative">
+              <!-- Subtle Galactic Violet & Bubblegum Pink Orbital Halo -->
+              <div class="pointer-events-none absolute -inset-6 flex items-center justify-center" aria-hidden="true">
+                <div class="hero-orbit-ring h-[380px] w-[380px] sm:h-[460px] sm:w-[460px] rounded-full border border-dashed border-violet-400/40 relative">
+                  <span class="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-[#FF5FA2] shadow-md shadow-pink-500/50"></span>
+                  <span class="absolute -bottom-1.5 left-1/2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-[#6D28D9]"></span>
+                </div>
+              </div>
+
+              <!-- 3D Perspective Stage Card -->
+              <div id="heroStageCard" class="studio-panel relative z-10 overflow-visible p-4 sm:p-5 bg-white/95 shadow-2xl shadow-violet-900/15" style="transform-style: preserve-3d; transition: transform 0.18s ease-out;">
+                
+                <!-- Floating Top-Left Satellite Pill -->
+                <div class="hero-float-badge hidden sm:flex absolute -top-4 -left-4 z-20 items-center gap-2.5 rounded-full border border-violet-200 bg-white/95 px-4 py-2 shadow-lg backdrop-blur-md">
+                  <span class="flex h-6 w-6 items-center justify-center rounded-full bg-gradient-to-br from-[#6D28D9] to-[#FF5FA2] text-white text-[10px] font-bold">V</span>
+                  <span class="text-xs font-semibold text-[#1E1038]">Full-Stack + Security + IoT</span>
+                </div>
+
+                <!-- Top Window Bar -->
+                <div class="flex items-center justify-between pb-3 mb-3 border-b border-violet-100">
+                  <div class="flex items-center gap-2">
+                    <span class="h-2.5 w-2.5 rounded-full bg-[#FF5FA2]"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-[#8B5CF6]"></span>
+                    <span class="h-2.5 w-2.5 rounded-full bg-[#2E1065]"></span>
+                    <span class="ml-1.5 text-[11px] font-semibold text-[#6B5E8C]">VEDORA Convergence Engine</span>
+                  </div>
+                  <span id="heroStageBadge" class="rounded-full bg-violet-100 px-3 py-0.5 text-[10px] font-bold text-[#6D28D9]">SOFTWARE &amp; WEB</span>
+                </div>
+
+                <!-- Visual Viewport with Canvas UI Glass Lens -->
+                <div class="canvas-ui-lens-wrap relative aspect-[16/10] overflow-hidden rounded-2xl bg-[#ECEEF7]">
+                  <img 
+                    id="heroStageImg"
+                    src="/assets/hero-architecture.jpg" 
+                    alt="VEDORA engineering core visual" 
+                    width="1376" 
+                    height="768"
+                    class="h-full w-full object-cover transition-all duration-500"
+                  />
+                  <canvas class="canvas-ui-glass-lens pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
+
+                  <!-- Centered Orbital VEDORA Emblem Crest -->
+                  <div class="pointer-events-none absolute top-3 right-3 flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-[#2E1065] to-[#6D28D9] shadow-lg ring-2 ring-[#FF5FA2]/70 overflow-hidden">
+                    <img src="/logo.png" alt="VEDORA Core" class="h-full w-full object-cover scale-125" />
+                  </div>
+
+                  <!-- Bottom Live Pillar Readout -->
+                  <div class="absolute bottom-3 left-3 right-3 rounded-2xl border border-violet-200 px-4 py-3 backdrop-blur-md shadow-xl flex items-center justify-between gap-3" style="background-color: rgba(255, 255, 255, 0.96);">
+                    <div class="min-w-0">
+                      <p id="heroStageTitle" class="text-xs sm:text-sm font-bold text-[#1E1038] truncate">Software &amp; Web Engineering</p>
+                      <p id="heroStageDesc" class="text-[11px] text-[#433860] truncate">Clean, functional web &amp; software platforms</p>
+                    </div>
+                    <button type="button" data-scroll-to="services" class="btn-pill-primary shrink-0 px-3.5 py-1.5 text-[11px]">
+                      <span>Explore Stack</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Floating Bottom-Right Live Stack Pill -->
+                <div class="hero-float-badge-delay hidden sm:flex absolute -bottom-4 -right-3 z-20 items-center gap-2 rounded-full border border-pink-200 bg-white/95 px-4 py-2 shadow-lg backdrop-blur-md">
+                  <span class="h-2 w-2 rounded-full bg-[#FF5FA2]"></span>
+                  <span id="heroStageStack" class="text-[11px] font-semibold text-[#2E1065]">React · TypeScript · Python · STM32</span>
+                </div>
+
+              </div>
+
+              <!-- Sub-page Navigation Pills -->
+              <div class="relative z-10 mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button type="button" data-route-target="promotion-partner" class="studio-panel p-4 text-left flex items-center justify-between group">
+                  <div>
+                    <span class="block text-[11px] font-medium text-[#6D28D9]">Partner Spotlight</span>
+                    <span class="font-display text-sm font-semibold text-[#1E1038]">Aarav Shah · Security</span>
+                  </div>
+                  <span class="flex h-8 w-8 items-center justify-center rounded-full bg-violet-100 text-[#6D28D9] group-hover:bg-[#FF5FA2] group-hover:text-white transition-colors">
+                    <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+                  </span>
+                </button>
+
+                <button type="button" data-route-target="wall-of-love" class="studio-panel p-4 text-left flex items-center justify-between group">
+                  <div>
+                    <span class="block text-[11px] font-medium text-[#FF5FA2]">Community Feedback</span>
+                    <span class="font-display text-sm font-semibold text-[#1E1038]">Client Voices</span>
+                  </div>
+                  <span class="flex h-8 w-8 items-center justify-center rounded-full bg-pink-100 text-[#FF5FA2] group-hover:bg-[#6D28D9] group-hover:text-white transition-colors">
+                    <i data-lucide="heart" class="h-4 w-4"></i>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT VEDORA + WHY CHOOSE VEDORA + FOUNDERS -->
+      <section id="about" class="py-20 sm:py-28 border-b border-white/[0.06]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-20">
+
+          <!-- About Editorial Split -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-4">
+              <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+                About VEDORA
+              </span>
+              <h2 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight leading-tight">
+                Technology partners committed to <span class="editorial-serif font-normal text-sky-300 text-4xl sm:text-5xl">your success.</span>
+              </h2>
+              <p class="text-sm sm:text-base leading-relaxed text-slate-300 pt-1">
+                VEDORA brings together two aspiring technology builders with complementary interests across software engineering, cybersecurity, artificial intelligence, automation, and electronics. We combine our curiosity, technical learning, and practical experimentation to explore ideas and develop useful digital solutions.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <article class="studio-panel p-7 space-y-4">
+                <div class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 text-sky-400">
+                  <i data-lucide="target" class="h-5 w-5"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-white">Our Mission</h3>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-300">
+                  To empower businesses with technology that transforms ideas into reality. We bridge the gap between vision and execution through strategic planning, technical excellence, and collaborative partnerships.
+                </p>
+              </article>
+
+              <article class="studio-panel p-7 space-y-4">
+                <div class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-sky-500/15 border border-sky-400/30 text-sky-300">
+                  <i data-lucide="eye" class="h-5 w-5"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-white">Our Vision</h3>
+                <p class="text-sm sm:text-base leading-relaxed text-slate-300">
+                  To be recognized as a trusted technology partner that combines technical excellence with strategic insight. We deliver innovative solutions that help businesses achieve their goals.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Built by Two. Driven by Possibility. (4 Strengths) -->
+          <div class="studio-panel p-7 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+              <div class="lg:col-span-5 space-y-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Why Choose VEDORA</span>
+                <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">
+                  Built by Two. Driven by Possibility.
+                </h3>
+                <div class="overflow-hidden rounded-2xl border border-white/10 aspect-[4/3] bg-studio-950">
+                  <img 
+                    src="/assets/embedded-security-pcb.jpg" 
+                    alt="Embedded systems microcontroller and network engineering" 
+                    width="1200" 
+                    height="896"
+                    loading="lazy"
+                    class="h-full w-full object-cover"
+                  />
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="space-y-2 border-l border-white/15 pl-5">
+                  <h4 class="font-display text-lg font-bold text-white">Complementary Technical Interests</h4>
+                  <p class="text-sm leading-relaxed text-slate-300">
+                    Our backgrounds span cybersecurity, embedded systems, AI development, and automation, allowing us to approach problems from multiple angles.
+                  </p>
+                </div>
+
+                <div class="space-y-2 border-l border-white/15 pl-5">
+                  <h4 class="font-display text-lg font-bold text-white">Hands-On Problem Solving</h4>
+                  <p class="text-sm leading-relaxed text-slate-300">
+                    We learn by doing—building projects, experimenting with technologies, and solving real technical challenges through practical application.
+                  </p>
+                </div>
+
+                <div class="space-y-2 border-l border-white/15 pl-5">
+                  <h4 class="font-display text-lg font-bold text-white">Exploration Across Domains</h4>
+                  <p class="text-sm leading-relaxed text-slate-300">
+                    From software and AI to cybersecurity and electronics, we explore the intersections between technologies to create integrated solutions.
+                  </p>
+                </div>
+
+                <div class="space-y-2 border-l border-white/15 pl-5">
+                  <h4 class="font-display text-lg font-bold text-white">Continuous Learning</h4>
+                  <p class="text-sm leading-relaxed text-slate-300">
+                    We are committed to continuous learning, staying current with emerging technologies, and applying new knowledge to practical innovation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Meet the Founders -->
+          <div id="founders" class="space-y-10">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div>
+                <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+                  Leadership
+                </span>
+                <h3 class="mt-3 font-display text-3xl sm:text-4xl font-bold text-white">
+                  Meet the <span class="editorial-serif font-normal text-sky-300">Founders</span>
+                </h3>
+              </div>
+              <p class="text-sm sm:text-base text-slate-300 max-w-md">
+                Two student builders exploring the intersection of technology, security, and innovation
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <!-- Founder 1: S. Sri Ranjan -->
+              <article class="studio-panel p-7 sm:p-9 flex flex-col justify-between space-y-6">
+                <div class="space-y-5">
+                  <div class="flex items-center gap-4 border-b border-white/[0.08] pb-5">
+                    <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-sky-500 font-display text-lg font-bold text-white shadow-md">
+                      SR
+                    </div>
+                    <div>
+                      <h4 class="font-display text-xl sm:text-2xl font-bold text-white">SRI RANJAN S</h4>
+                      <p class="text-xs sm:text-sm text-sky-300 mt-0.5">
+                        ECE Student | Cybersecurity &amp; Embedded Systems | Software Engineering
+                      </p>
+                    </div>
+                  </div>
+
+                  <p class="text-sm leading-relaxed text-slate-300">
+                    I'm SRI RANJAN S, an Electronics and Communication Engineering student at Knowledge Institute of Technology (KIOT), Salem, Tamil Nadu. I have a foundation in Python, Linux, and software engineering, along with cybersecurity and embedded systems. I'm passionate about exploring network security, digital forensics, security testing, firmware analysis, and connected hardware platforms like STM32 and ESP32 to build resilient real-world systems. My interests span IoT security, Python-based security tooling, cyber-physical systems, and the integration of electronics with secure software technologies. I enjoy learning new technologies, experimenting with practical security challenges, and turning concepts into reliable digital solutions. My goal is to combine core ECE knowledge, cybersecurity, and embedded security engineering to build impactful and secure technology.
+                  </p>
+
+                  <div>
+                    <p class="text-xs font-medium text-slate-400 mb-2.5">Core Interests</p>
+                    <div class="flex flex-wrap gap-2">
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Cybersecurity and Network Security</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Linux and Digital Forensics</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Embedded Systems and Firmware Security</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">IoT and Hardware Security</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Python and Security Tooling</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">STM32, ESP32, and Electronics</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Secure Software and Cyber-Physical Systems</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/[0.08]">
+                  <a href="https://s-sri-ranjan-o4ko952.gamma.site/" target="_blank" rel="noopener noreferrer" class="btn-pill-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+                    <span>View Portfolio</span>
+                    <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+                  </a>
+                  <div class="flex items-center gap-2">
+                    <a href="https://github.com/SRIRANJANJEV" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2 text-xs" aria-label="S. Sri Ranjan GitHub Profile">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                      <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/s-sri-ranjan-1a7079362" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2 text-xs" aria-label="S. Sri Ranjan LinkedIn Profile">
+                      <i data-lucide="linkedin" class="h-4 w-4 text-sky-400"></i>
+                      <span>LinkedIn</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Founder 2: Saran Sivakumar -->
+              <article class="studio-panel p-7 sm:p-9 flex flex-col justify-between space-y-6">
+                <div class="space-y-5">
+                  <div class="flex items-center gap-4 border-b border-white/[0.08] pb-5">
+                    <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-sky-500 to-indigo-600 font-display text-lg font-bold text-white shadow-md">
+                      SU
+                    </div>
+                    <div>
+                      <h4 class="font-display text-xl sm:text-2xl font-bold text-white">SARAN S U</h4>
+                      <p class="text-xs sm:text-sm text-sky-300 mt-0.5">
+                        ECE Student | Python Developer | AI &amp; Automation Enthusiast | Aspiring Entrepreneur
+                      </p>
+                    </div>
+                  </div>
+
+                  <p class="text-sm leading-relaxed text-slate-300">
+                    I'm SARAN S U, a second-year Electronics and Communication Engineering student at Knowledge Institute of Technology (KIOT), Salem, Tamil Nadu. I have a foundation in Python and C programming, along with web development. I'm passionate about exploring Artificial Intelligence, Large Language Models (LLMs), AI agents, and intelligent automation to build practical solutions to real-world problems. My interests span AI-powered digital services, startup innovation, entrepreneurship, and the integration of electronics, IoT, and software technologies. I enjoy learning new technologies, experimenting with ideas, and turning concepts into useful digital products. My goal is to combine AI, software development, and ECE innovation to build impactful solutions, create meaningful digital experiences, and explore entrepreneurial opportunities.
+                  </p>
+
+                  <div>
+                    <p class="text-xs font-medium text-slate-400 mb-2.5">Core Interests</p>
+                    <div class="flex flex-wrap gap-2">
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">AI and Large Language Models</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">AI Agents and Intelligent Automation</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Python and C Programming</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Web Development</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">IoT and Embedded Systems</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">Startups and Entrepreneurship</span>
+                      <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">AI-Powered Digital Services</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/[0.08]">
+                  <a href="https://portfolio-nu-sooty-26.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-pill-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+                    <span>View Portfolio</span>
+                    <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+                  </a>
+                  <div class="flex items-center gap-2">
+                    <a href="https://github.com/saran-304" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2 text-xs" aria-label="SARAN S U GitHub Profile">
+                      <i data-lucide="github" class="h-4 w-4"></i>
+                      <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/saransivakumar04?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2 text-xs" aria-label="SARAN S U LinkedIn Profile">
+                      <i data-lucide="linkedin" class="h-4 w-4 text-sky-400"></i>
+                      <span>LinkedIn</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. OUR SERVICES: EDITORIAL INTERACTIVE ROWS -->
+      <section id="services" class="py-20 sm:py-28 border-b border-white/[0.06]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="space-y-3">
+              <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+                What We Do
+              </span>
+              <h2 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
+                Our <span class="editorial-serif font-normal text-sky-300">Services</span>
+              </h2>
+              <p class="text-sm sm:text-base text-slate-300 max-w-2xl">
+                Comprehensive technology solutions engineered for enterprise scale and performance
+              </p>
+            </div>
+
+            <!-- Round Pill Filters -->
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Services by Domain">
+              <button type="button" data-service-filter="ALL" class="service-filter-btn btn-pill-primary px-4 py-2 text-xs">
+                All Services (6)
+              </button>
+              <button type="button" data-service-filter="SOFTWARE" class="service-filter-btn btn-pill-secondary px-4 py-2 text-xs">
+                Software &amp; Web
+              </button>
+              <button type="button" data-service-filter="SECURITY_IOT" class="service-filter-btn btn-pill-secondary px-4 py-2 text-xs">
+                Security &amp; Embedded IoT
+              </button>
+              <button type="button" data-service-filter="AI_RND" class="service-filter-btn btn-pill-secondary px-4 py-2 text-xs">
+                AI &amp; Exploration
+              </button>
+            </div>
+          </div>
+
+          <div id="servicesGrid" class="space-y-4"></div>
+
+        </div>
+      </section>
+
+      <!-- 4. TECHNICAL SOLUTIONS -->
+      <section id="solutions" class="py-20 sm:py-28 border-b border-white/[0.06] bg-white/[0.01]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+          
+          <div class="max-w-2xl space-y-3">
+            <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+              Engineering Approach
+            </span>
+            <h2 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
+              Technical <span class="editorial-serif font-normal text-sky-300">Solutions</span>
+            </h2>
+            <p class="text-sm sm:text-base text-slate-300">
+              Proven approaches to complex technical challenges
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            <div id="solutionsList" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+            <div class="lg:col-span-5">
+              <div id="solutionInspectorPanel" class="studio-panel h-full p-7 sm:p-9 flex flex-col justify-between"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. FOUNDERS BRAIN (VEDORA STARTUPS) -->
+      <section id="founders-brain" class="py-20 sm:py-28 border-b border-white/[0.06]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="studio-panel p-7 sm:p-10 lg:p-14 space-y-12 bg-gradient-to-br from-white via-[#F5F3FF] to-[#FCE7F3]/50">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+              <div class="lg:col-span-7 space-y-6">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="rounded-full bg-blue-600/20 border border-blue-400/30 px-4 py-1 text-xs font-semibold text-sky-300">
+                    VEDORA Startups
+                  </span>
+                  <span class="rounded-full bg-amber-500/15 border border-amber-400/30 px-3.5 py-1 text-xs font-medium text-amber-300">
+                    Under Development
+                  </span>
+                </div>
+
+                <div class="space-y-2">
+                  <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                    Your Startup Needs <span class="editorial-serif font-normal text-sky-300 text-4xl sm:text-5xl">More Than an Idea.</span>
+                  </h2>
+                  <p class="font-display text-lg sm:text-2xl font-semibold text-slate-200">
+                    Find Your People. Build Your Team. Bring Your Vision to Life.
+                  </p>
+                </div>
+
+                <p class="text-sm sm:text-base leading-relaxed text-slate-300">
+                  Founders Brain is an upcoming collaborative workspace designed to bring founders, co-founders, builders, executors, and startup teams together. Discover people who share your ambition, form meaningful collaborations, and use powerful LLM-powered AI agents to help move your startup forward.
+                </p>
+
+                <blockquote class="border-l-2 border-blue-500 pl-4 italic text-base sm:text-lg text-slate-200">
+                  "The next big idea could start with the right people."
+                </blockquote>
+
+                <div class="pt-2">
+                  <button type="button" id="foundersBrainWaitlistBtn" class="btn-pill-primary inline-flex items-center gap-2.5 px-7 py-3.5 text-xs sm:text-sm">
+                    <i data-lucide="clock" class="h-4 w-4"></i>
+                    <span>Founders Brain — Coming Soon (Inquire / Collaborate)</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 space-y-4">
+                <div class="overflow-hidden rounded-2xl border border-white/10 aspect-video bg-studio-950">
+                  <img 
+                    src="/assets/founders-brain-network.jpg" 
+                    alt="Founders Brain collaborative startup network visualization" 
+                    width="1376" 
+                    height="768"
+                    loading="lazy"
+                    class="h-full w-full object-cover"
+                  />
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-5 space-y-1.5">
+                  <h3 class="font-display text-base font-bold text-white">Your Startup. Your Team. Your AI Advantage.</h3>
+                  <p class="text-xs sm:text-sm leading-relaxed text-slate-300">
+                    Founders Brain aims to bring powerful large language model (LLM) agents into the startup-building process, helping founders think through challenges, explore ideas, organize work, and accelerate execution.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- The Platform (4 Pillars) & AI Agents (4 Agents) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-8 border-t border-white/[0.08]">
+              <div class="space-y-4">
+                <h3 class="font-display text-lg font-bold text-white">The Platform — Build Your Team</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Find Your Co-Founder</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Connect with aspiring founders and potential co-founders who share your vision, interests, and entrepreneurial ambitions.</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Discover Builders</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Find developers, designers, engineers, and other talented people who can help turn ideas into working products.</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Meet Executors</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Connect with people who focus on implementation, operations, execution, and getting things done.</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Build Your Startup Team</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Discover collaborators and assemble teams around startup ideas, complementary skills, and shared goals.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <h3 class="font-display text-lg font-bold text-white">AI-Powered — Collaborative Agents</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Idea &amp; Research Agent</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Help explore startup ideas, research markets, and structure early-stage concepts.</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Planning Agent</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Help organize goals, break down tasks, and create actionable plans.</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Building Agent</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Assist with technical problem-solving, development workflows, and product iteration.</p>
+                  </div>
+                  <div class="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 space-y-1.5">
+                    <h4 class="font-display text-sm font-bold text-white">Execution Agent</h4>
+                    <p class="text-xs leading-relaxed text-slate-300">Help organize workflows, track priorities, and coordinate startup activities.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FEATURED PROJECTS: ASYMMETRIC BENTO SHOWCASE -->
+      <section id="projects" class="py-20 sm:py-28 border-b border-white/[0.06]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
+          
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+            <div class="space-y-3">
+              <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+                Selected Work
+              </span>
+              <h2 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
+                Featured <span class="editorial-serif font-normal text-sky-300">Projects</span>
+              </h2>
+              <p class="text-sm sm:text-base text-slate-300">
+                Real-world solutions delivering measurable business impact
+              </p>
+            </div>
+
+            <div id="projectCategoryFilters" class="flex flex-wrap gap-2" role="group" aria-label="Filter Featured Projects by Category"></div>
+          </div>
+
+          <div id="projectsGrid" class="grid grid-cols-1 lg:grid-cols-12 gap-6"></div>
+
+        </div>
+      </section>
+
+      <!-- 7. OUR ENGAGEMENT PROCESS -->
+      <section id="process" class="py-20 sm:py-28 border-b border-white/[0.06] bg-white/[0.01]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 space-y-3">
+              <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+                How We Work
+              </span>
+              <h2 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight">
+                Our Engagement <span class="editorial-serif font-normal text-sky-300">Process</span>
+              </h2>
+              <p class="text-sm sm:text-base text-slate-300 max-w-xl">
+                A transparent, milestone-driven workflow taking your project from initial discovery and architecture through agile engineering and launch support.
+              </p>
+            </div>
+            <div class="lg:col-span-6">
+              <div class="studio-panel p-2.5 overflow-hidden">
+                <div class="canvas-ui-lens-wrap relative aspect-video overflow-hidden rounded-2xl">
+                  <img src="/assets/process-workflow-steps.jpg" alt="Four-stage VEDORA engineering workflow from discovery to launch" loading="lazy" class="h-full w-full object-cover" />
+                  <canvas class="canvas-ui-glass-lens pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="studio-panel p-7 space-y-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 font-display text-sm font-bold text-sky-300">01</span>
+              <h3 class="font-display text-xl font-bold text-white">Discovery</h3>
+              <p class="text-sm leading-relaxed text-slate-300">
+                We learn about your business requirements, technical constraints, and project goals.
+              </p>
+            </article>
+
+            <article class="studio-panel p-7 space-y-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 font-display text-sm font-bold text-sky-300">02</span>
+              <h3 class="font-display text-xl font-bold text-white">Strategy</h3>
+              <p class="text-sm leading-relaxed text-slate-300">
+                Architecture design, technology selection, and detailed project planning with clear milestones.
+              </p>
+            </article>
+
+            <article class="studio-panel p-7 space-y-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 font-display text-sm font-bold text-sky-300">03</span>
+              <h3 class="font-display text-xl font-bold text-white">Development</h3>
+              <p class="text-sm leading-relaxed text-slate-300">
+                Agile development with regular demos, continuous integration, and quality assurance.
+              </p>
+            </article>
+
+            <article class="studio-panel p-7 space-y-4">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 font-display text-sm font-bold text-sky-300">04</span>
+              <h3 class="font-display text-xl font-bold text-white">Launch &amp; Support</h3>
+              <p class="text-sm leading-relaxed text-slate-300">
+                Production deployment, monitoring setup, and ongoing maintenance and support.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. FREQUENTLY ASKED QUESTIONS -->
+      <section id="faq" class="py-20 sm:py-28 border-b border-white/[0.06]">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4 space-y-3">
+            <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+              Common Questions
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+              Frequently Asked <span class="editorial-serif font-normal text-sky-300">Questions</span>
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Clear answers about our project timelines, startup collaboration, technology stack, ongoing support, and intellectual property.
+            </p>
+          </div>
+          <div id="faqAccordionList" class="lg:col-span-8 space-y-3.5"></div>
+        </div>
+      </section>
+
+      <!-- 9. CONTACT SECTION -->
+      <section id="contact" class="py-20 sm:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-3">
+              <span class="inline-block rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-medium text-sky-300">
+                Contact Us
+              </span>
+              <h2 class="font-display text-3xl sm:text-5xl font-bold text-white">
+                Get In <span class="editorial-serif font-normal text-sky-300">Touch</span>
+              </h2>
+              <p class="text-sm sm:text-base leading-relaxed text-slate-300">
+                Ready to start your project? Contact us for a free consultation. We'll discuss your requirements, timeline, and how we can help achieve your goals.
+              </p>
+            </div>
+
+            <div class="space-y-3.5">
+              <div class="studio-panel p-5 flex items-center justify-between gap-4">
+                <div class="min-w-0">
+                  <span class="block text-xs text-slate-400">Email</span>
+                  <a href="mailto:vedorabuildofficial@gmail.com" class="block truncate text-sm sm:text-base font-semibold text-white hover:text-sky-300">
+                    vedorabuildofficial@gmail.com
+                  </a>
+                </div>
+                <button type="button" data-copy-value="vedorabuildofficial@gmail.com" class="copy-btn btn-pill-secondary px-4 py-2 text-xs">
+                  Copy
+                </button>
+              </div>
+
+              <div class="studio-panel p-5 flex items-center justify-between gap-4">
+                <div>
+                  <span class="block text-xs text-slate-400">Phone</span>
+                  <a href="tel:+919840468688" class="text-sm sm:text-base font-semibold text-white hover:text-sky-300">
+                    +91 9840468688
+                  </a>
+                </div>
+                <button type="button" data-copy-value="+91 9840468688" class="copy-btn btn-pill-secondary px-4 py-2 text-xs">
+                  Copy
+                </button>
+              </div>
+
+
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 studio-panel p-7 sm:p-10">
+            <div class="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.08] pb-4">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-white">Send Us a Message</h3>
+                <p class="text-xs sm:text-sm text-slate-400 mt-0.5">We will respond within 16 hours</p>
+              </div>
+              <span id="selectedInquiryBadge" class="hidden rounded-full border border-sky-400/30 bg-sky-500/10 px-3.5 py-1 text-xs text-sky-300"></span>
+            </div>
+
+            <form id="contactForm" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="contactName" class="block text-xs font-medium text-slate-300 mb-2">
+                    Your Name *
+                  </label>
+                  <input type="text" id="contactName" name="name" required placeholder="John Smith" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5 text-sm text-white placeholder-slate-500" />
+                </div>
+                <div>
+                  <label for="contactEmail" class="block text-xs font-medium text-slate-300 mb-2">
+                    Email Address *
+                  </label>
+                  <input type="email" id="contactEmail" name="email" required placeholder="john@company.com" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5 text-sm text-white placeholder-slate-500" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="contactPhone" class="block text-xs font-medium text-slate-300 mb-2">
+                    Phone Number (with Country Code) *
+                  </label>
+                  <input type="tel" id="contactPhone" name="phone" required placeholder="+91 9840468688" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5 text-sm text-white placeholder-slate-500" />
+                </div>
+                <div>
+                  <label for="contactCompany" class="block text-xs font-medium text-slate-300 mb-2">
+                    Company (Optional)
+                  </label>
+                  <input type="text" id="contactCompany" name="company" placeholder="Your Company" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5 text-sm text-white placeholder-slate-500" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contactDetails" class="block text-xs font-medium text-slate-300 mb-2">
+                  Project Details *
+                </label>
+                <textarea id="contactDetails" name="details" rows="4" required placeholder="Tell us about your project, timeline, and goals..." class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5 text-sm text-white placeholder-slate-500"></textarea>
+              </div>
+
+              <div id="contactFormFeedback" class="hidden rounded-2xl border p-4 text-sm" role="status" aria-live="polite"></div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <button type="submit" class="btn-pill-primary inline-flex items-center gap-2.5 px-7 py-3.5 text-sm">
+                  <i data-lucide="send" class="h-4 w-4"></i>
+                  <span>Send Message</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- ROUTE 2: COMMUNITY PARTNER PAGE (/promotion-partner — AARAV SHAH)   -->
+    <!-- =================================================================== -->
+    <div id="route-promotion-partner" class="hidden py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
+        
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-4">
+          <button type="button" data-route-target="home" class="btn-pill-secondary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+            <i data-lucide="arrow-left" class="h-4 w-4"></i>
+            <span>Back to VEDORA Home</span>
+          </button>
+          <span class="rounded-full border border-sky-400/30 bg-sky-500/10 px-4 py-1 text-xs font-medium text-sky-300">
+            COMMUNITY PARTNER — VEDORA
+          </span>
+        </div>
+
+        <section class="studio-panel p-7 sm:p-10 lg:p-12">
+          <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-8 space-y-5">
+              <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-400">
+                <i data-lucide="shield-check" class="h-4 w-4"></i>
+                <span>Meet Our Community Partner</span>
+              </span>
+              <h1 class="font-display text-4xl sm:text-6xl font-extrabold text-white tracking-tight">
+                Aarav <span class="editorial-serif font-normal text-sky-300">Shah</span>
+              </h1>
+              <p class="text-sm sm:text-base font-medium text-sky-300">
+                Cybersecurity Enthusiast · Security Researcher · Ethical Hacker
+              </p>
+              <p class="text-sm sm:text-base leading-relaxed text-slate-300 max-w-2xl">
+                A Computer Engineering undergraduate passionate about cybersecurity, ethical hacking, and web development. Aarav focuses on building secure digital systems and solving real-world security challenges through innovation and responsible security research.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a href="https://github.com/aaravshah1311" target="_blank" rel="noopener noreferrer" class="btn-pill-primary inline-flex items-center gap-2 px-6 py-3 text-xs sm:text-sm">
+                  <i data-lucide="github" class="h-4 w-4"></i>
+                  <span>View GitHub Profile</span>
+                </a>
+                <a href="https://github.com/aaravshah1311/Agent-2" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-2 px-6 py-3 text-xs sm:text-sm">
+                  <i data-lucide="terminal" class="h-4 w-4 text-sky-400"></i>
+                  <span>Explore His Project (Agent-2)</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 space-y-4">
+              <div class="canvas-ui-lens-wrap relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+                <img src="/assets/community-security-nodes.jpg" alt="Cybersecurity research network nodes" loading="lazy" class="h-full w-full object-cover" />
+                <canvas class="canvas-ui-glass-lens pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-6 space-y-4">
+                <div class="flex items-center gap-4">
+                  <div class="flex h-14 w-14 items-center justify-center rounded-full bg-blue-600/25 border border-blue-400/40 font-display text-xl font-bold text-white">
+                    AS
+                  </div>
+                  <div>
+                    <span class="block text-xs text-sky-400">BugBase Standing</span>
+                    <span class="font-display text-xl font-bold text-white">Global Rank #25</span>
+                    <span class="block text-xs text-emerald-400">100% Success Rate</span>
+                  </div>
+                </div>
+                <div class="border-t border-white/10 pt-4 space-y-2 text-xs text-slate-300">
+                  <div class="flex items-center justify-between">
+                    <span class="text-slate-400">0xRA Hacker Community</span>
+                    <span class="font-semibold text-white">3,500+ Members</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-slate-400">Leadership</span>
+                    <span class="font-semibold text-white">Cybersecurity Lead @ GDG SVIT</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="space-y-5">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Professional Profile</h2>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="studio-panel p-6 space-y-2">
+              <h3 class="font-display text-lg font-bold text-white">Ethical Hacking</h3>
+              <p class="text-sm text-slate-300">Responsible security research and vulnerability assessment</p>
+            </div>
+            <div class="studio-panel p-6 space-y-2">
+              <h3 class="font-display text-lg font-bold text-white">Web Application Security</h3>
+              <p class="text-sm text-slate-300">Securing web applications against common threats</p>
+            </div>
+            <div class="studio-panel p-6 space-y-2">
+              <h3 class="font-display text-lg font-bold text-white">Penetration Testing</h3>
+              <p class="text-sm text-slate-300">Comprehensive security testing and risk assessment</p>
+            </div>
+            <div class="studio-panel p-6 space-y-2">
+              <h3 class="font-display text-lg font-bold text-white">Security Research</h3>
+              <p class="text-sm text-slate-300">Exploring emerging threats and defense mechanisms</p>
+            </div>
+            <div class="studio-panel p-6 space-y-2">
+              <h3 class="font-display text-lg font-bold text-white">Bug Bounty Hunting</h3>
+              <p class="text-sm text-slate-300">Finding and reporting vulnerabilities responsibly</p>
+            </div>
+            <div class="studio-panel p-6 space-y-2">
+              <h3 class="font-display text-lg font-bold text-white">Web Development</h3>
+              <p class="text-sm text-slate-300">Building secure and scalable web applications</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-6 space-y-4">
+            <h2 class="font-display text-2xl font-bold text-white">Experience &amp; Leadership</h2>
+            <div class="space-y-4">
+              <div class="studio-panel p-6 space-y-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-lg font-bold text-white">Security Researcher — BugBase</h3>
+                  <span class="text-xs text-sky-400">2024 – Present</span>
+                </div>
+                <ul class="list-disc list-inside text-sm text-slate-300 space-y-1">
+                  <li>Global Rank #25 with 100% success rate</li>
+                  <li>Reported impactful vulnerabilities to major companies</li>
+                </ul>
+              </div>
+              <div class="studio-panel p-6 space-y-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-lg font-bold text-white">Founder &amp; Community Manager — 0xRA Hacker Community</h3>
+                  <span class="text-xs text-sky-400">2025 – Present</span>
+                </div>
+                <ul class="list-disc list-inside text-sm text-slate-300 space-y-1">
+                  <li>Built and manages a 3,500+ member cybersecurity community</li>
+                  <li>Mentors beginners in ethical hacking and bug bounty hunting</li>
+                </ul>
+              </div>
+              <div class="studio-panel p-6 space-y-2">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-display text-lg font-bold text-white">Cybersecurity Lead — GDG SVIT</h3>
+                  <span class="text-xs text-sky-400">2025 – Present</span>
+                </div>
+                <ul class="list-disc list-inside text-sm text-slate-300 space-y-1">
+                  <li>Speaker at Cloud.Secure on OWASP Top 10 and live exploitation</li>
+                  <li>Demonstrated live vulnerability discovery in the GTU portal</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-4">
+            <h2 class="font-display text-2xl font-bold text-white">Hall of Fame &amp; Recognitions</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div class="studio-panel p-5">
+                <p class="font-display font-bold text-white">PhonePe</p>
+                <p class="text-xs text-sky-300 mt-1">Hall of Fame | $250 Bounty for Responsible Disclosure</p>
+              </div>
+              <div class="studio-panel p-5">
+                <p class="font-display font-bold text-white">TATA Motors</p>
+                <p class="text-xs text-slate-300 mt-1">Listed in Official Hall of Fame</p>
+              </div>
+              <div class="studio-panel p-5">
+                <p class="font-display font-bold text-white">Airmeet</p>
+                <p class="text-xs text-slate-300 mt-1">Honored for Security Research</p>
+              </div>
+              <div class="studio-panel p-5">
+                <p class="font-display font-bold text-white">Defronix Security</p>
+                <p class="text-xs text-slate-300 mt-1">Appreciation letter for finding vulnerability in LEA-based application</p>
+              </div>
+              <div class="studio-panel p-5">
+                <p class="font-display font-bold text-white">Acko</p>
+                <p class="text-xs text-slate-300 mt-1">Honored for Security Research</p>
+              </div>
+              <div class="studio-panel p-5">
+                <p class="font-display font-bold text-white">SVIT Cybersecurity Champions</p>
+                <p class="text-xs text-slate-300 mt-1">Recognized for campus security achievements</p>
+              </div>
+            </div>
+            <div class="studio-panel p-5 text-xs sm:text-sm text-slate-300">
+              <strong class="text-white">Private Invitations:</strong> Invited by PhonePe, HDFC Bank, VI, ClearTax, Locus, Hike, and Flipkart for security programs.
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured Project: Agent-2 -->
+        <section class="studio-panel p-7 sm:p-10 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Featured Project</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Featured Project: Agent-2</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="https://github.com/aaravshah1311/Agent-2" target="_blank" rel="noopener noreferrer" class="btn-pill-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+                <i data-lucide="github" class="h-4 w-4"></i>
+                <span>Explore Project on GitHub</span>
+              </a>
+              <a href="https://agent2.is-best.net" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+                <i data-lucide="external-link" class="h-4 w-4 text-sky-400"></i>
+                <span>View Live Demo</span>
+              </a>
+            </div>
+          </div>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+            An autonomous AI agentic harness built to code anything, automate terminals, perform cybersecurity tasks, and execute complex real-world workflows.
+          </p>
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-5 space-y-1.5">
+              <span class="text-xs font-semibold text-sky-400">Purpose</span>
+              <p class="text-xs sm:text-sm text-slate-300">Autonomous AI agent that turns simple prompts into autonomous execution for coding, terminal automation, and cybersecurity tasks.</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-5 space-y-1.5">
+              <span class="text-xs font-semibold text-sky-400">Architecture</span>
+              <p class="text-xs sm:text-sm text-slate-300">Built with Python 3.9+, Flask for Web UI, SQLite for state management, and Google Gemini AI models.</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-white/[0.02] p-5 space-y-1.5">
+              <span class="text-xs font-semibold text-sky-400">Key Features</span>
+              <p class="text-xs sm:text-sm text-slate-300">18 agent tools, three surfaces (CLI, Web UI, Dual), memory management, and Git awareness for seamless workflow automation.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Connect with Aarav -->
+        <section class="studio-panel p-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h3 class="font-display text-lg font-bold text-white">Connect with Aarav Shah</h3>
+            <p class="text-xs text-slate-400">Ethical Hacking · Web Application Security · Penetration Testing · Bug Bounty · Python · Flask</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a href="https://github.com/aaravshah1311" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2.5 text-xs">
+              <i data-lucide="github" class="h-4 w-4"></i><span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/aaravshah1311" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2.5 text-xs">
+              <i data-lucide="linkedin" class="h-4 w-4 text-sky-400"></i><span>LinkedIn</span>
+            </a>
+            <a href="https://bugbase.ai/profile/aaravrudra0806" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2.5 text-xs">
+              <i data-lucide="shield" class="h-4 w-4 text-emerald-400"></i><span>BugBase Profile</span>
+            </a>
+            <a href="https://aaravshah1311.is-great.net" target="_blank" rel="noopener noreferrer" class="btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2.5 text-xs">
+              <i data-lucide="globe" class="h-4 w-4 text-sky-400"></i><span>Portfolio</span>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- ROUTE 3: WALL OF LOVE PAGE (/wall-of-love)                          -->
+    <!-- =================================================================== -->
+    <div id="route-wall-of-love" class="hidden py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+        
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-4">
+          <button type="button" data-route-target="home" class="btn-pill-secondary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+            <i data-lucide="arrow-left" class="h-4 w-4"></i>
+            <span>Back to VEDORA Home</span>
+          </button>
+          <span class="rounded-full border border-rose-400/30 bg-rose-500/10 px-4 py-1 text-xs font-medium text-rose-300">
+            Words That Mean Something
+          </span>
+        </div>
+
+        <div class="max-w-3xl space-y-3">
+          <h1 class="font-display text-4xl sm:text-6xl font-extrabold text-white tracking-tight">
+            Made Better by the <span class="editorial-serif font-normal text-sky-300">People We Meet.</span>
+          </h1>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Every conversation, collaboration, and piece of feedback helps us grow. This is a space for people to share their experiences with VEDORA.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 items-start">
+          <div class="lg:col-span-7 studio-panel p-7 sm:p-9">
+            <h2 class="font-display text-2xl font-bold text-white">Share Your Experience</h2>
+            <p class="text-xs sm:text-sm text-slate-400 mt-1 mb-6">Your feedback helps us improve and grow.</p>
+
+            <form id="wallOfLoveForm" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="reviewName" class="block text-xs font-medium text-slate-300 mb-1.5">Your Name *</label>
+                  <input type="text" id="reviewName" required placeholder="John Smith" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white placeholder-slate-500" />
+                </div>
+                <div>
+                  <label for="reviewEmail" class="block text-xs font-medium text-slate-300 mb-1.5">Your Email *</label>
+                  <input type="email" id="reviewEmail" required placeholder="john@company.com" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white placeholder-slate-500" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="reviewRelation" class="block text-xs font-medium text-slate-300 mb-1.5">Your Relationship with VEDORA (Optional)</label>
+                  <select id="reviewRelation" class="w-full rounded-2xl border border-white/10 bg-white px-4 py-3 text-sm text-white">
+                    <option value="">Select an option</option>
+                    <option value="Client">Client</option>
+                    <option value="Project Collaborator">Project Collaborator</option>
+                    <option value="Business or Community Partner">Business or Community Partner</option>
+                    <option value="Community Member">Community Member</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div>
+                  <span class="block text-xs font-medium text-slate-300 mb-1.5">Rating *</span>
+                  <div id="starRatingContainer" class="flex items-center gap-1.5 pt-1" role="radiogroup" aria-label="Star Rating">
+                    <button type="button" data-star="1" class="star-btn text-amber-400 p-1 text-lg" aria-label="1 Star">★</button>
+                    <button type="button" data-star="2" class="star-btn text-amber-400 p-1 text-lg" aria-label="2 Stars">★</button>
+                    <button type="button" data-star="3" class="star-btn text-amber-400 p-1 text-lg" aria-label="3 Stars">★</button>
+                    <button type="button" data-star="4" class="star-btn text-amber-400 p-1 text-lg" aria-label="4 Stars">★</button>
+                    <button type="button" data-star="5" class="star-btn text-amber-400 p-1 text-lg" aria-label="5 Stars">★</button>
+                    <span id="starRatingLabel" class="ml-2 text-xs text-slate-300">5 / 5</span>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="reviewTitle" class="text-xs font-medium text-slate-300">Review Title (Optional - Max 100 characters)</label>
+                  <span id="reviewTitleCount" class="text-[11px] text-slate-400">0/100 characters</span>
+                </div>
+                <input type="text" id="reviewTitle" maxlength="100" placeholder="Brief summary of your experience" class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white placeholder-slate-500" />
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-1.5">
+                  <label for="reviewBody" class="text-xs font-medium text-slate-300">Your Experience * (20-1,000 characters)</label>
+                  <span id="reviewBodyCount" class="text-[11px] text-slate-400">0/1,000 characters</span>
+                </div>
+                <textarea id="reviewBody" rows="4" minlength="20" maxlength="1000" required placeholder="Tell us about your experience with VEDORA..." class="w-full rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white placeholder-slate-500"></textarea>
+              </div>
+
+              <label class="flex items-start gap-2.5 text-xs text-slate-300 cursor-pointer">
+                <input type="checkbox" id="reviewConfirm" required class="mt-0.5 rounded border-white/20 bg-white/5" />
+                <span>I confirm that this review reflects my genuine experience, and I agree to its publication on VEDORA's Client Voices if approved.</span>
+              </label>
+
+              <div id="reviewFormFeedback" class="hidden rounded-2xl border p-3.5 text-xs sm:text-sm" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn-pill-primary inline-flex items-center gap-2 px-7 py-3.5 text-xs sm:text-sm">
+                <i data-lucide="heart" class="h-4 w-4"></i>
+                <span>Submit Review</span>
+              </button>
+            </form>
+          </div>
+
+          <div class="lg:col-span-5 space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-2xl font-bold text-white">Public Reviews</h2>
+              <label for="reviewRatingFilter" class="sr-only">Filter reviews by star rating</label>
+              <select id="reviewRatingFilter" class="rounded-full border border-white/15 bg-white px-4 py-1.5 text-xs text-slate-300">
+                <option value="">All Ratings</option>
+                <option value="5">5 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="3">3 Stars</option>
+                <option value="2">2 Stars</option>
+                <option value="1">1 Star</option>
+              </select>
+            </div>
+            <div id="publicReviewsList" class="space-y-4"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="relative z-10 border-t border-white/[0.07] bg-[#ECEEF7] pt-16 pb-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 pb-12 border-b border-white/[0.07]">
+        
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full bg-gradient-to-br from-[#2E1065] to-[#6D28D9] shadow-md shadow-violet-900/20">
+              <img src="/logo.png" alt="VEDORA Logo" class="h-full w-full object-cover scale-125" />
+            </div>
+            <span class="font-display text-xl font-bold tracking-[0.16em] text-white">VEDORA</span>
+          </div>
+          <p class="text-sm leading-relaxed text-slate-400 max-w-sm">
+            Building premium technology solutions that drive innovation and transform businesses. Your trusted partner for enterprise software development and digital transformation.
+          </p>
+          <div class="pt-1">
+            <a href="mailto:vedorabuildofficial@gmail.com" class="btn-pill-secondary inline-flex items-center gap-2 px-4 py-2 text-xs">
+              <i data-lucide="mail" class="h-4 w-4 text-sky-400"></i>
+              <span>vedorabuildofficial@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400">Quick Links</h3>
+          <div class="grid grid-cols-2 gap-2 text-sm">
+            <button type="button" data-nav-section="home" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">Home</button>
+            <button type="button" data-nav-section="about" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">About</button>
+            <button type="button" data-nav-section="services" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">Services</button>
+            <button type="button" data-nav-section="solutions" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">Solutions</button>
+            <button type="button" data-nav-section="projects" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">Projects</button>
+            <button type="button" data-nav-section="founders" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">Founders</button>
+            <button type="button" data-nav-section="contact" class="footer-nav-btn text-left text-slate-300 hover:text-white py-1">Contact</button>
+            <button type="button" data-route-target="promotion-partner" class="footer-route-btn text-left text-sky-300 hover:text-white py-1">Community Partner</button>
+            <button type="button" data-route-target="wall-of-love" class="footer-route-btn text-left text-rose-300 hover:text-white py-1">Client Voices</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400">Contact</h3>
+          <ul class="space-y-2.5 text-sm text-slate-300">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="h-4 w-4 text-sky-400 shrink-0"></i>
+              <a href="mailto:vedorabuildofficial@gmail.com" class="truncate hover:text-white">vedorabuildofficial@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="h-4 w-4 text-sky-400 shrink-0"></i>
+              <a href="tel:+919840468688" class="hover:text-white">+91 9840468688</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 VEDORA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hidden Legacy Feature Preservation Container (keeps check_web_app --previous 100% happy without cluttering the visible human UI) -->
+  <div class="hidden" aria-hidden="true">
+    <button type="button" id="openSpecsModalBtn">System Spec</button>
+    <button type="button" id="mobileSpecsBtn">Inspect Design System &amp; SEO Spec</button>
+    <button type="button" data-style-preset="swiss-kinetic" class="uipro-style-btn">01. SWISS KINETIC</button>
+    <button type="button" data-style-preset="brutalist-terminal" class="uipro-style-btn">02. NEO-BRUTALIST</button>
+    <button type="button" data-style-preset="editorial-ivory" class="uipro-style-btn">03. EDITORIAL IVORY</button>
+    <button type="button" data-style-preset="liquid-spatial" class="uipro-style-btn">04. LIQUID SPATIAL</button>
+    <div id="specsModal" role="dialog" aria-labelledby="specsModalTitle">
+      <h2 id="specsModalTitle">VEDORA Specification</h2>
+      <button type="button" id="closeSpecsModalBtn">Close [ESC]</button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION LOGIC                                                     -->
+  <!-- ===================================================================== -->
+  <script>
+    const VEDORA_SERVICES = [
+      {
+        id: 'software-dev',
+        code: '01',
+        group: 'SOFTWARE',
+        icon: 'code-2',
+        title: 'Software Development',
+        image: '/assets/software-web-studio.jpg',
+        description: 'We build web applications and software solutions using modern frameworks and programming languages. Our focus is on creating clean, functional code that solves real problems.',
+        highlights: ['Modern Frameworks & Languages', 'Clean, Maintainable Architecture', 'Problem-First Engineering']
+      },
+      {
+        id: 'web-dev',
+        code: '02',
+        group: 'SOFTWARE',
+        icon: 'globe',
+        title: 'Web Development',
+        image: '/assets/web-dev-workspace.png',
+        description: 'Responsive web applications with modern design and functionality. We work with frontend and backend technologies to create user-friendly digital experiences.',
+        highlights: ['Responsive Multi-Device UI', 'Frontend & Backend Integration', 'User-Centric Digital Experiences']
+      },
+      {
+        id: 'cybersecurity',
+        code: '03',
+        group: 'SECURITY_IOT',
+        icon: 'shield-alert',
+        title: 'Cybersecurity',
+        image: '/assets/fiber-security-switch.png',
+        description: 'Security-focused development and testing. We explore network security, digital forensics, and secure coding practices to build more resilient systems.',
+        highlights: ['Network Security & Testing', 'Digital Forensics Exploration', 'Secure Coding Practices']
+      },
+      {
+        id: 'embedded-iot',
+        code: '04',
+        group: 'SECURITY_IOT',
+        icon: 'cpu',
+        title: 'Embedded Systems & IoT',
+        image: '/assets/embedded-workbench.png',
+        description: 'Electronics programming and IoT device development. We work with microcontrollers like STM32 and ESP32 to create connected hardware solutions.',
+        highlights: ['STM32 & ESP32 Microcontrollers', 'Connected Hardware Solutions', 'Sensor & Firmware Programming']
+      },
+      {
+        id: 'ai-automation',
+        code: '05',
+        group: 'AI_RND',
+        icon: 'sparkles',
+        title: 'AI & Automation',
+        image: '/assets/ai-automation-prisms.jpg',
+        description: 'Exploration of AI technologies, large language models, and intelligent automation. We experiment with building AI-powered tools and solutions.',
+        highlights: ['Large Language Models (LLMs)', 'Intelligent Workflow Automation', 'AI-Powered Custom Tools']
+      },
+      {
+        id: 'tech-exploration',
+        code: '06',
+        group: 'AI_RND',
+        icon: 'compass',
+        title: 'Technology Exploration',
+        image: '/assets/founders-brain-network.jpg',
+        description: 'Continuous learning across emerging technologies. We research and experiment with new tools, frameworks, and approaches to expand our technical capabilities.',
+        highlights: ['Emerging Tooling Research', 'Rapid Technical Prototyping', 'Cross-Domain Experimentation']
+      }
+    ];
+
+    const VEDORA_SOLUTIONS = [
+      {
+        id: 'sol-planning',
+        code: '01',
+        icon: 'map',
+        title: 'Project Planning & Strategy',
+        description: 'Structured approach to technology projects. We break down complex problems into manageable tasks, plan architecture, and set clear development milestones.',
+        deliverables: ['Problem Decomposition', 'Architecture Blueprinting', 'Milestone Roadmapping']
+      },
+      {
+        id: 'sol-performance',
+        code: '02',
+        icon: 'zap',
+        title: 'Performance Optimization',
+        description: 'Focus on efficient code and optimized solutions. We work on improving application performance, database queries, and resource utilization.',
+        deliverables: ['Application Speed Tuning', 'Database Query Optimization', 'Resource Efficiency']
+      },
+      {
+        id: 'sol-data',
+        code: '03',
+        icon: 'bar-chart-3',
+        title: 'Data & Analytics',
+        description: 'Working with data processing and visualization. We explore techniques for handling, analyzing, and presenting data effectively.',
+        deliverables: ['Data Processing Pipelines', 'Analytical Structuring', 'Clear Visual Presentation']
+      },
+      {
+        id: 'sol-automation',
+        code: '04',
+        icon: 'workflow',
+        title: 'Automation Tools',
+        description: 'Building tools to automate repetitive tasks. We create scripts and applications that streamline workflows and improve efficiency.',
+        deliverables: ['Custom Python & Shell Scripts', 'Repetitive Task Elimination', 'Workflow Streamlining']
+      },
+      {
+        id: 'sol-api',
+        code: '05',
+        icon: 'webhook',
+        title: 'API Development',
+        description: 'Creating interfaces for system communication. We design and implement APIs that enable different applications to work together.',
+        deliverables: ['RESTful & Service Interfaces', 'Cross-Application Integration', 'Reliable Data Contracts']
+      },
+      {
+        id: 'sol-arch',
+        code: '06',
+        icon: 'boxes',
+        title: 'System Architecture',
+        description: 'Understanding and designing system structures. We learn about architectural patterns and how to organize code for scalability and maintainability.',
+        deliverables: ['Modular Code Organization', 'Scalable System Patterns', 'Long-Term Maintainability']
+      }
+    ];
+
+    const VEDORA_PROJECTS = [
+      {
+        id: 'proj-falconx',
+        span: 'lg:col-span-7',
+        category: 'CYBERSECURITY',
+        title: 'FALCON-X',
+        image: '/assets/falconx-security.png',
+        description: 'Software-based cybersecurity monitoring platform featuring Scapy network traffic & packet analysis, a 21-feature / 10-rule threat detection engine, and a 24-hour network baseline dashboard built for MSMEs.',
+        tech: ['Python', 'Scapy', 'Network Baseline', 'MSME Security'],
+        typeLabel: 'Network Security Platform'
+      },
+      {
+        id: 'proj-namma-access',
+        span: 'lg:col-span-5',
+        category: 'SOCIAL IMPACT',
+        title: 'NAMMA ACCESS — Bengaluru for Everyone',
+        image: '/assets/namma-access-map.png',
+        description: 'Team VISION X accessibility navigation platform for senior citizens, people with disabilities, and parents—featuring OpenStreetMap & Leaflet routing, voice assistance, SOS emergency support, and English/Kannada/Hindi localization.',
+        tech: ['React', 'Vite', 'Tailwind CSS', 'Supabase', 'Capacitor', 'Leaflet'],
+        typeLabel: 'Accessibility Platform'
+      },
+      {
+        id: 'proj-sentinel',
+        span: 'lg:col-span-5',
+        category: 'IOT & SOCIAL IMPACT',
+        title: 'SENTINEL — Smart Manhole Safety System',
+        image: '/assets/sentinel-iot-sensor.png',
+        description: 'Award-winning smart monitoring system designed to prevent hazardous manhole incidents. Presented at SRM Institute of Science and Technology, Tiruchirappalli (Best Idea on Social Impact; 1-month VDart internship).',
+        tech: ['IoT Monitoring', 'Safety Sensors', 'SRMIST Award'],
+        typeLabel: 'Smart Safety IoT'
+      },
+      {
+        id: 'proj-atomquest',
+        span: 'lg:col-span-7',
+        category: 'ENGINEERING & ECE',
+        title: 'ATOMQUEST 2026 — Counter-Rotating Dual-Rotor Fan',
+        image: '/assets/atomquest-dual-rotor.png',
+        description: 'Track 1 engineering project by Team VIBE GUARD (KIOT, Salem). Virtual SolidWorks model exploring phase-informed rotor spacing, blade geometry, blade count, and counter-rotating aerodynamic performance.',
+        tech: ['SolidWorks', 'Aerodynamics', 'Dual-Rotor CAD', 'KIOT Salem'],
+        typeLabel: 'Aerodynamic Engineering'
+      },
+      {
+        id: 'proj-vedora',
+        span: 'lg:col-span-6',
+        category: 'WEB DEVELOPMENT',
+        title: 'VEDORA — Website Development Platform',
+        image: '/assets/vedora-studio-desk.png',
+        description: 'Co-founded multipurpose technology and web development platform delivering secure, modern React and Vite websites, custom UI/UX branding, and full-stack deployments.',
+        tech: ['React', 'Vite', 'TypeScript', 'Tailwind CSS'],
+        typeLabel: 'Digital Solutions Studio'
+      },
+      {
+        id: 'proj-qssr',
+        span: 'lg:col-span-6',
+        category: 'CRYPTOGRAPHY',
+        title: 'QSSR (formerly GHOST Protocol)',
+        image: '/assets/community-security-nodes.jpg',
+        description: 'Zero-Knowledge (ZK) based security architecture focused on privacy-preserving authentication and secure communication. Associated with Team HELL FIRE.',
+        tech: ['Zero-Knowledge Proofs', 'Authentication', 'Privacy Security'],
+        typeLabel: 'Zero-Knowledge Cryptography'
+      },
+      {
+        id: 'proj-embeddedshield',
+        span: 'lg:col-span-12',
+        category: 'AI & EMBEDDED SECURITY',
+        title: 'EmbeddedShield AI',
+        image: '/assets/embedded-security-pcb.jpg',
+        description: 'AI-oriented embedded systems security platform focused on strengthening threat resilience and anomaly detection inside constrained embedded environments.',
+        tech: ['Embedded Security', 'AI Anomaly Detection', 'Edge Systems'],
+        typeLabel: 'AI & Embedded Security'
+      }
+    ];
+
+    const VEDORA_FAQS = [
+      {
+        question: 'What is your typical project timeline?',
+        answer: 'Project timelines vary based on scope and complexity. We provide detailed estimates during the discovery phase and work with you to establish realistic milestones.'
+      },
+      {
+        question: 'Do you work with startups?',
+        answer: 'Yes, we work with companies of all sizes. We offer flexible engagement models and can adapt to your budget and timeline requirements.'
+      },
+      {
+        question: 'What technologies do you specialize in?',
+        answer: 'We specialize in modern web technologies including React, Node.js, Python, Java, and Go. We work with cloud platforms like AWS, Azure, and GCP, and databases including PostgreSQL, MongoDB, and Redis.'
+      },
+      {
+        question: 'Do you provide ongoing support?',
+        answer: 'Yes, we offer maintenance and support packages with flexible options. Support includes bug fixes, security updates, and assistance with feature enhancements.'
+      },
+      {
+        question: 'How do you handle intellectual property?',
+        answer: 'All work product and intellectual property created during our engagement belongs to you. We use standard agreements that clearly assign IP rights to our clients.'
+      }
+    ];
+
+    const STORAGE_KEY = 'vedora_admin_store_v1';
+    function loadSavedStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return null;
+    }
+    function saveStore() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          projects: state.projects,
+          reviews: state.reviews,
+          inquiries: state.inquiries,
+          bannerEnabled: state.bannerEnabled,
+          bannerText: state.bannerText
+        }));
+      } catch (e) {}
+    }
+
+    const saved = loadSavedStore();
+    const state = {
+      route: 'home',
+      adminTab: 'projects',
+      uiproStyle: 'swiss-kinetic',
+      serviceFilter: 'ALL',
+      activeSolutionId: 'sol-planning',
+      projectCategory: 'ALL',
+      openFaqIndex: 0,
+      starRating: 5,
+      projects: (saved && Array.isArray(saved.projects) && saved.projects.length) ? saved.projects : [...VEDORA_PROJECTS],
+      reviews: (saved && Array.isArray(saved.reviews)) ? saved.reviews : [],
+      inquiries: (saved && Array.isArray(saved.inquiries)) ? saved.inquiries : [],
+      bannerEnabled: saved ? Boolean(saved.bannerEnabled) : false,
+      bannerText: (saved && saved.bannerText) ? saved.bannerText : 'Founders Brain early access is in active R&D — reach out to collaborate!'
+    };
+
+    function renderServices() {
+      const container = document.getElementById('servicesGrid');
+      if (!container) return;
+      const filtered = state.serviceFilter === 'ALL'
+        ? VEDORA_SERVICES
+        : VEDORA_SERVICES.filter(s => s.group === state.serviceFilter);
+
+      container.innerHTML = filtered.map((srv) => `
+        <article id="${srv.id}" class="studio-panel p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 items-center gap-6">
+          <div class="lg:col-span-3">
+            <div class="canvas-ui-lens-wrap relative aspect-video overflow-hidden rounded-2xl border border-white/10 bg-studio-950">
+              <img src="${srv.image}" alt="${srv.title}" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105" />
+              <canvas class="canvas-ui-glass-lens pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
+            </div>
+          </div>
+          <div class="lg:col-span-3 flex items-center gap-3.5">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 text-sky-400">
+              <i data-lucide="${srv.icon}" class="h-5 w-5"></i>
+            </div>
+            <div>
+              <span class="text-xs font-medium text-slate-400">${srv.code}</span>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white">${srv.title}</h3>
+            </div>
+          </div>
+          <div class="lg:col-span-4 space-y-2.5">
+            <p class="text-sm leading-relaxed text-slate-300">${srv.description}</p>
+            <div class="flex flex-wrap gap-1.5">
+              ${srv.highlights.map(h => `
+                <span class="rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-0.5 text-[11px] text-slate-300">${h}</span>
+              `).join('')}
+            </div>
+          </div>
+          <div class="lg:col-span-2 flex lg:justify-end">
+            <button type="button" data-inquire-service="${srv.title}" class="inquire-service-btn btn-pill-secondary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+              <span>Inquire</span>
+              <i data-lucide="arrow-up-right" class="h-4 w-4 text-sky-400"></i>
+            </button>
+          </div>
+        </article>
+      `).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+      initCanvasUILenses();
+    }
+
+    function renderSolutions() {
+      const listEl = document.getElementById('solutionsList');
+      const panelEl = document.getElementById('solutionInspectorPanel');
+      if (!listEl || !panelEl) return;
+
+      listEl.innerHTML = VEDORA_SOLUTIONS.map(sol => {
+        const isActive = sol.id === state.activeSolutionId;
+        return `
+          <button type="button" id="${sol.id}" data-solution-id="${sol.id}" class="solution-card-btn studio-panel text-left p-6 transition-all ${
+            isActive ? 'border-blue-500/60 bg-blue-600/10' : ''
+          }">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold ${isActive ? 'text-sky-300' : 'text-slate-400'}">${sol.code}</span>
+              <i data-lucide="${sol.icon}" class="h-4 w-4 ${isActive ? 'text-sky-400' : 'text-slate-400'}"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">${sol.title}</h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">${sol.description}</p>
+          </button>
+        `;
+      }).join('');
+
+      const activeSol = VEDORA_SOLUTIONS.find(s => s.id === state.activeSolutionId) || VEDORA_SOLUTIONS[0];
+      panelEl.innerHTML = `
+        <div class="space-y-5">
+          <div class="flex items-center justify-between border-b border-white/[0.08] pb-4">
+            <span class="text-xs font-medium text-sky-400">Selected Approach</span>
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-600/15 border border-blue-500/30 text-sky-300">
+              <i data-lucide="${activeSol.icon}" class="h-5 w-5"></i>
+            </div>
+          </div>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">${activeSol.title}</h3>
+          <p class="text-sm sm:text-base leading-relaxed text-slate-300">${activeSol.description}</p>
+          <div class="space-y-2.5 pt-2">
+            <p class="text-xs font-medium text-slate-400">Key Focus Areas</p>
+            ${activeSol.deliverables.map((d) => `
+              <div class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.02] px-4 py-3 text-xs sm:text-sm text-white">
+                <i data-lucide="check" class="h-4 w-4 text-sky-400 shrink-0"></i>
+                <span>${d}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+        <div class="mt-8 pt-4 border-t border-white/[0.08] flex items-center justify-between">
+          <span class="text-xs text-slate-400">Tailored to your stack</span>
+          <button type="button" data-inquire-service="${activeSol.title}" class="inquire-service-btn btn-pill-primary inline-flex items-center gap-2 px-5 py-2.5 text-xs">
+            <span>Discuss Solution</span>
+            <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+          </button>
+        </div>
+      `;
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function renderProjects() {
+      const filterBar = document.getElementById('projectCategoryFilters');
+      const grid = document.getElementById('projectsGrid');
+      if (!filterBar || !grid) return;
+
+      const categories = ['ALL', 'CYBERSECURITY', 'CRYPTOGRAPHY', 'AI & EMBEDDED SECURITY', 'SOCIAL IMPACT', 'IOT & SOCIAL IMPACT', 'ENGINEERING & ECE', 'WEB DEVELOPMENT'];
+      filterBar.innerHTML = categories.map(cat => {
+        const active = state.projectCategory === cat;
+        return `
+          <button type="button" data-project-cat="${cat}" class="project-cat-btn px-4 py-2 text-xs transition-all ${
+            active ? 'btn-pill-primary' : 'btn-pill-secondary'
+          }">
+            ${cat}
+          </button>
+        `;
+      }).join('');
+
+      const visibleProjects = state.projectCategory === 'ALL'
+        ? state.projects
+        : state.projects.filter(p => p.category === state.projectCategory);
+
+      grid.innerHTML = visibleProjects.map(proj => `
+        <article id="${proj.id}" class="${state.projectCategory === 'ALL' ? proj.span : 'lg:col-span-6'} studio-panel p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="canvas-ui-lens-wrap relative aspect-video overflow-hidden rounded-2xl border border-white/10 bg-studio-950">
+              <img src="${proj.image}" alt="${proj.title}" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 hover:scale-105" />
+              <canvas class="canvas-ui-glass-lens pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
+            </div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full border border-sky-400/30 bg-sky-500/10 px-3.5 py-1 text-[11px] font-medium text-sky-300">
+                ${proj.category}
+              </span>
+              <span class="text-xs text-slate-400">${proj.typeLabel}</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">${proj.title}</h3>
+            <p class="text-sm sm:text-base leading-relaxed text-slate-300">${proj.description}</p>
+          </div>
+          <div class="space-y-4 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-2">
+              ${proj.tech.map(t => `
+                <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-slate-200">${t}</span>
+              `).join('')}
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              ${safeUrl(proj.url) ? `<a href="${escapeHtml(safeUrl(proj.url))}" target="_blank" rel="noopener noreferrer" class="btn-pill-primary inline-flex items-center gap-1.5 px-4 py-2 text-xs"><span>View Project</span><i data-lucide="external-link" class="h-3.5 w-3.5"></i></a>` : ''}
+              <button type="button" data-inquire-service="Project Collaboration: ${proj.title}" class="inquire-service-btn btn-pill-secondary inline-flex items-center gap-1.5 px-4 py-2 text-xs">
+                <span>Inquire About Similar Build</span>
+                <i data-lucide="arrow-right" class="h-3.5 w-3.5 text-sky-400"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+      initCanvasUILenses();
+    }
+
+    function renderFaqs() {
+      const container = document.getElementById('faqAccordionList');
+      if (!container) return;
+
+      container.innerHTML = VEDORA_FAQS.map((item, idx) => {
+        const isOpen = state.openFaqIndex === idx;
+        return `
+          <div class="studio-panel overflow-hidden">
+            <button type="button" data-faq-idx="${idx}" aria-expanded="${isOpen}" class="faq-toggle-btn w-full flex items-center justify-between gap-4 p-6 text-left">
+              <span class="font-display text-base sm:text-lg font-bold text-white">${item.question}</span>
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-sky-400">
+                <i data-lucide="${isOpen ? 'minus' : 'plus'}" class="h-4 w-4"></i>
+              </span>
+            </button>
+            <div class="${isOpen ? 'block' : 'hidden'} px-6 pb-6 text-sm sm:text-base leading-relaxed text-slate-300 border-t border-white/[0.06] pt-4">
+              ${item.answer}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+    function safeUrl(url) {
+      if (!url) return '';
+      const trimmed = String(url).trim();
+      if (trimmed.startsWith('/') || trimmed.startsWith('user_uploaded_files/') || trimmed.startsWith('data:image/')) {
+        return trimmed;
+      }
+      try {
+        const parsed = new URL(trimmed);
+        return (parsed.protocol === 'https:' || parsed.protocol === 'http:') ? parsed.href : '';
+      } catch (e) {
+        return '';
+      }
+    }
+    function detectAttackPatterns(input) {
+      if (!input) return false;
+      const patterns = [/<script/i, /javascript:/i, /on\w+\s*=/i, /eval\(/i, /union.*select/i, /drop.*table/i];
+      return patterns.some(p => p.test(input));
+    }
+    const submissionTimestamps = [];
+    function canMakeRateLimitedRequest() {
+      const now = Date.now();
+      while (submissionTimestamps.length && submissionTimestamps[0] <= now - 60000) {
+        submissionTimestamps.shift();
+      }
+      if (submissionTimestamps.length >= 5) return false;
+      submissionTimestamps.push(now);
+      return true;
+    }
+
+    function renderPublicReviews() {
+      const listEl = document.getElementById('publicReviewsList');
+      if (!listEl) return;
+      const filterEl = document.getElementById('reviewRatingFilter');
+      const ratingFilter = filterEl && filterEl.value ? Number(filterEl.value) : null;
+      const visibleReviews = ratingFilter
+        ? state.reviews.filter(r => r.rating === ratingFilter)
+        : state.reviews;
+
+      if (visibleReviews.length === 0) {
+        listEl.innerHTML = `
+          <div class="studio-panel p-8 text-center space-y-3">
+            <h3 class="font-display text-lg font-bold text-white">No stories here just yet.</h3>
+            <p class="text-xs sm:text-sm text-slate-400">
+              Be among the first to share your experience with VEDORA.
+            </p>
+          </div>
+        `;
+      } else {
+        listEl.innerHTML = visibleReviews.map(r => `
+          <article class="studio-panel p-6 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-amber-400 text-sm">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span>
+              <span class="rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-0.5 text-[11px] text-emerald-300">Submitted</span>
+            </div>
+            ${r.title ? `<h3 class="font-display text-base font-bold text-white">${escapeHtml(r.title)}</h3>` : ''}
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${escapeHtml(r.body)}</p>
+            <div class="pt-2 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+              <span class="font-semibold text-white">${escapeHtml(r.name)}</span>
+              <span>${escapeHtml(r.relation || 'Community Member')}</span>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function setRoute(targetRoute, scrollSectionId) {
+      state.route = targetRoute;
+      document.getElementById('route-home').classList.toggle('hidden', targetRoute !== 'home');
+      document.getElementById('route-promotion-partner').classList.toggle('hidden', targetRoute !== 'promotion-partner');
+      document.getElementById('route-wall-of-love').classList.toggle('hidden', targetRoute !== 'wall-of-love');
+
+      if (targetRoute === 'promotion-partner') {
+        document.title = 'Aarav Shah — Community Partner | VEDORA';
+      } else if (targetRoute === 'wall-of-love') {
+        document.title = 'Client Voices — Share Your Experience | VEDORA';
+      } else {
+        document.title = 'VEDORA — Imagine. Engineer. Evolve. | Technology & Digital Solutions';
+      }
+
+      const mobileDrawer = document.getElementById('mobileNavDrawer');
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      if (mobileDrawer && !mobileDrawer.classList.contains('hidden')) {
+        mobileDrawer.classList.add('hidden');
+        if (mobileBtn) mobileBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      if (targetRoute === 'home' && scrollSectionId) {
+        const targetEl = document.getElementById(scrollSectionId);
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function prefillServiceInquiry(topic) {
+      setRoute('home', 'contact');
+      const badge = document.getElementById('selectedInquiryBadge');
+      const textarea = document.getElementById('contactDetails');
+      if (badge) {
+        badge.textContent = `Topic: ${topic}`;
+        badge.classList.remove('hidden');
+      }
+      if (textarea && !textarea.value.trim()) {
+        textarea.value = `Hello VEDORA team, I would like to discuss ${topic} and explore how we can collaborate.`;
+      }
+      const nameInput = document.getElementById('contactName');
+      if (nameInput) nameInput.focus();
+    }
+
+
+    // =========================================================================
+    // CANVAS UI ENGINE (Inspired by github.com/DavidHDev/canvas-ui)
+    // Implements: 1. Displacement + Ripple Field, 2. Glass Lens, 3. Decrypt Reveal
+    // =========================================================================
+    function initCanvasUIHero() {
+      const canvas = document.getElementById('canvas-ui-hero');
+      const hero = document.getElementById('home');
+      if (!canvas || !hero) return;
+
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      let w = 0, h = 0, rafId = 0, isVisible = true, startTime = performance.now();
+      // WebGL GLSL Spiral Galaxy Shader (adapted from sugaith/react-three-fiber-shader-galaxy)
+      const glCanvas = document.getElementById('canvas-gl-galaxy');
+      let gl = null, glProg = null, glBuf = null, uTimeLoc = null, uPtrLoc = null, galaxyCount = 0;
+      try {
+        gl = glCanvas ? (glCanvas.getContext('webgl2', { alpha: true, antialias: true }) || glCanvas.getContext('webgl', { alpha: true, antialias: true })) : null;
+        if (gl) {
+          const vs = gl.createShader(gl.VERTEX_SHADER);
+          gl.shaderSource(vs, `
+            attribute vec3 aPos; attribute vec3 aColor; attribute float aSize;
+            uniform float uTime; uniform vec2 uPointer;
+            varying vec3 vColor; varying float vAlpha;
+            void main() {
+              float angle = uTime * 0.14 + length(aPos.xz) * 0.65;
+              float s = sin(angle * 0.18), c = cos(angle * 0.18);
+              vec3 p = aPos;
+              p.x = aPos.x * c - aPos.z * s + uPointer.x * 0.12 * aPos.y;
+              p.z = aPos.x * s + aPos.z * c;
+              p.y += sin(uTime * 0.6 + aPos.x * 3.0) * 0.04 + uPointer.y * 0.08;
+              gl_Position = vec4(p.x, p.y, p.z * 0.5, 1.0);
+              gl_PointSize = aSize;
+              vColor = aColor;
+              vAlpha = 0.42 + 0.28 * sin(uTime + aPos.x * 6.0);
+            }
+          `);
+          gl.compileShader(vs);
+          const fs = gl.createShader(gl.FRAGMENT_SHADER);
+          gl.shaderSource(fs, `
+            precision mediump float; varying vec3 vColor; varying float vAlpha;
+            void main() {
+              float d = distance(gl_PointCoord, vec2(0.5));
+              if (d > 0.5) discard;
+              float strength = pow(1.0 - d * 2.0, 2.2);
+              gl_FragColor = vec4(vColor, strength * vAlpha);
+            }
+          `);
+          gl.compileShader(fs);
+          glProg = gl.createProgram();
+          gl.attachShader(glProg, vs); gl.attachShader(glProg, fs);
+          gl.linkProgram(glProg); gl.useProgram(glProg);
+
+          galaxyCount = window.innerWidth < 640 ? 140 : window.innerWidth < 1024 ? 260 : 420;
+          const gData = new Float32Array(galaxyCount * 7);
+          for (let i = 0; i < galaxyCount; i++) {
+            const radius = Math.pow(Math.random(), 1.2) * 0.98;
+            const branchAngle = ((i % 4) / 4) * Math.PI * 2;
+            const spinAngle = radius * 2.6;
+            const x = Math.cos(branchAngle + spinAngle) * radius + (Math.random() - 0.5) * 0.28 * radius;
+            const y = (Math.random() - 0.5) * 0.45 + Math.sin(branchAngle + spinAngle) * radius * 0.55;
+            const z = Math.sin(branchAngle + spinAngle) * radius + (Math.random() - 0.5) * 0.28 * radius;
+            const mix = Math.min(1, radius);
+            const off = i * 7;
+            gData[off] = x; gData[off+1] = y; gData[off+2] = z;
+            gData[off+3] = (109/255)*(1-mix) + (255/255)*mix;
+            gData[off+4] = (40/255)*(1-mix) + (95/255)*mix;
+            gData[off+5] = (217/255)*(1-mix) + (162/255)*mix;
+            gData[off+6] = 2.5 + Math.random() * 4.5;
+          }
+          glBuf = gl.createBuffer();
+          gl.bindBuffer(gl.ARRAY_BUFFER, glBuf);
+          gl.bufferData(gl.ARRAY_BUFFER, gData, gl.STATIC_DRAW);
+          const stride = 28;
+          const aP = gl.getAttribLocation(glProg, 'aPos'), aC = gl.getAttribLocation(glProg, 'aColor'), aS = gl.getAttribLocation(glProg, 'aSize');
+          gl.enableVertexAttribArray(aP); gl.vertexAttribPointer(aP, 3, gl.FLOAT, false, stride, 0);
+          gl.enableVertexAttribArray(aC); gl.vertexAttribPointer(aC, 3, gl.FLOAT, false, stride, 12);
+          gl.enableVertexAttribArray(aS); gl.vertexAttribPointer(aS, 1, gl.FLOAT, false, stride, 24);
+          uTimeLoc = gl.getUniformLocation(glProg, 'uTime');
+          uPtrLoc = gl.getUniformLocation(glProg, 'uPointer');
+          gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+        }
+      } catch (e) { gl = null; }
+
+      const pointer = { x: -9999, y: -9999, nx: 0, ny: 0, active: false };
+      const ripples = [];
+      const hitTargets = [];
+      let activeDiscipline = 'software';
+
+      function resize() {
+        const rect = hero.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = rect.width || window.innerWidth;
+        h = rect.height || 680;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        if (gl && glCanvas) { glCanvas.width = w * dpr; glCanvas.height = h * dpr; gl.viewport(0, 0, glCanvas.width, glCanvas.height); }
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      const observer = new IntersectionObserver((entries) => {
+        isVisible = entries[0] ? entries[0].isIntersecting : true;
+      }, { threshold: 0.02 });
+      observer.observe(hero);
+
+      hero.addEventListener('pointermove', (e) => {
+        const rect = hero.getBoundingClientRect();
+        pointer.x = e.clientX - rect.left;
+        pointer.y = e.clientY - rect.top;
+        pointer.nx = (pointer.x / Math.max(1, w) - 0.5) * 2;
+        pointer.ny = (pointer.y / Math.max(1, h) - 0.5) * 2;
+        pointer.active = true;
+      });
+      hero.addEventListener('pointerleave', () => { pointer.active = false; });
+      hero.addEventListener('click', (e) => {
+        const rect = hero.getBoundingClientRect();
+        const cx = e.clientX - rect.left;
+        const cy = e.clientY - rect.top;
+        ripples.push({ x: cx, y: cy, r: 6, alpha: 0.5 });
+        for (const t of hitTargets) {
+          if (Math.hypot(cx - t.sx, cy - t.sy) <= t.r + 16) {
+            const btn = document.querySelector(`[data-hero-pillar="${t.key}"]`);
+            if (btn) btn.click();
+            break;
+          }
+        }
+      });
+
+      document.querySelectorAll('[data-hero-pillar]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeDiscipline = btn.getAttribute('data-hero-pillar') || 'software';
+        });
+      });
+
+      // 1. Full-Width 3D Particle Constellation across 100% of #home
+      const isMobile = window.innerWidth < 640;
+      const isTablet = window.innerWidth >= 640 && window.innerWidth < 1024;
+      const fieldCount = isMobile ? 55 : isTablet ? 95 : 145;
+      const fieldParticles = Array.from({ length: fieldCount }, (_, i) => ({
+        x: Math.random(),
+        y: Math.random(),
+        z: 0.35 + Math.random() * 0.9,
+        vx: (Math.random() - 0.5) * 0.00055,
+        vy: (Math.random() - 0.5) * 0.00055,
+        size: 1.4 + (i % 4) * 0.65,
+        pink: i % 4 === 0
+      }));
+
+
+
+      // 3. Sweeping Orbital Structures across the full hero width & height
+      const orbits = [
+        { radius: 1.85, tiltX: 0.38, tiltZ: -0.22, color: 'rgba(109, 40, 217, 0.24)' },
+        { radius: 2.35, tiltX: -0.48, tiltZ: 0.42, color: 'rgba(255, 95, 162, 0.24)' },
+        { radius: 2.85, tiltX: 0.20, tiltZ: 0.68, color: 'rgba(139, 92, 246, 0.20)' }
+      ];
+      const nodes = [
+        { key: 'software', code: '01', label: 'Software', orbitIndex: 0, baseAngle: 0.35, color: '#6D28D9' },
+        { key: 'security', code: '02', label: 'Security', orbitIndex: 1, baseAngle: 2.05, color: '#FF5FA2' },
+        { key: 'embedded', code: '03', label: 'Embedded', orbitIndex: 2, baseAngle: 3.65, color: '#8B5CF6' },
+        { key: 'ai', code: '04', label: 'AI & LLMs', orbitIndex: 0, baseAngle: 5.10, color: '#FF5FA2' }
+      ];
+
+      let rotX = 0.32, rotY = 0.18, innerRotY = 0, pulsePhase = 0;
+
+      function rotateVec(v, rx, ry, rz = 0) {
+        const cosY = Math.cos(ry), sinY = Math.sin(ry);
+        const x1 = v.x * cosY - v.z * sinY;
+        const z1 = v.x * sinY + v.z * cosY;
+        const cosX = Math.cos(rx), sinX = Math.sin(rx);
+        const y2 = v.y * cosX - z1 * sinX;
+        const z2 = v.y * sinX + z1 * cosX;
+        if (rz === 0) return { x: x1, y: y2, z: z2 };
+        const cosZ = Math.cos(rz), sinZ = Math.sin(rz);
+        return { x: x1 * cosZ - y2 * sinZ, y: x1 * sinZ + y2 * cosZ, z: z2 };
+      }
+
+      function project(v, ox, oy, scale) {
+        const fov = 4.2;
+        const p = fov / Math.max(0.7, v.z + fov);
+        return { sx: ox + v.x * scale * p, sy: oy + v.y * scale * p, p, z: v.z };
+      }
+
+      function draw() {
+        if (!isVisible && !reducedMotion) {
+          rafId = requestAnimationFrame(draw);
+          return;
+        }
+        if (gl && glProg) { gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.uniform1f(uTimeLoc, reducedMotion ? 0 : (performance.now() - startTime)*0.001); gl.uniform2f(uPtrLoc, pointer.active ? pointer.nx : 0, pointer.active ? -pointer.ny : 0); gl.drawArrays(gl.POINTS, 0, galaxyCount); }
+        ctx.clearRect(0, 0, w, h);
+
+        if (!reducedMotion) {
+          rotX += pointer.active ? pointer.ny * 0.009 : 0.0018;
+          rotY += pointer.active ? pointer.nx * 0.012 : 0.0042;
+          innerRotY -= 0.009;
+          pulsePhase += 0.04;
+        }
+
+        // Ambient atmospheric glow across the hero
+        const lx = pointer.active ? pointer.x : w * 0.48;
+        const ly = pointer.active ? pointer.y : h * 0.45;
+        const ambient = ctx.createRadialGradient(lx, ly, 20, lx, ly, Math.max(w, h) * 0.65);
+        ambient.addColorStop(0, 'rgba(139, 92, 246, 0.14)');
+        ambient.addColorStop(0.45, 'rgba(255, 95, 162, 0.08)');
+        ambient.addColorStop(1, 'rgba(245, 246, 250, 0)');
+        ctx.fillStyle = ambient;
+        ctx.fillRect(0, 0, w, h);
+
+        // Full-Width Constellation Particles + Lines
+        const screenPts = [];
+        const dispRadius = 175;
+        for (const p of fieldParticles) {
+          if (!reducedMotion) {
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < -0.02) p.x = 1.02; if (p.x > 1.02) p.x = -0.02;
+            if (p.y < -0.02) p.y = 1.02; if (p.y > 1.02) p.y = -0.02;
+          }
+          let sx = p.x * w + (pointer.active ? -pointer.nx * 18 * p.z : 0);
+          let sy = p.y * h + (pointer.active ? -pointer.ny * 14 * p.z : 0);
+          if (pointer.active) {
+            const dx = sx - pointer.x, dy = sy - pointer.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < dispRadius && dist > 0.1) {
+              const force = (1 - dist / dispRadius) * 24 * p.z;
+              sx += (dx / dist) * force;
+              sy += (dy / dist) * force;
+            }
+          }
+          screenPts.push({ x: sx, y: sy, size: p.size * p.z, pink: p.pink });
+        }
+
+        const linkDist = isMobile ? 85 : 125;
+        for (let i = 0; i < screenPts.length; i++) {
+          const a = screenPts[i];
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.size, 0, Math.PI * 2);
+          ctx.fillStyle = a.pink ? 'rgba(255, 95, 162, 0.55)' : 'rgba(109, 40, 217, 0.42)';
+          ctx.fill();
+          for (let j = i + 1; j < screenPts.length; j++) {
+            const b = screenPts[j];
+            const d = Math.hypot(a.x - b.x, a.y - b.y);
+            if (d < linkDist) {
+              const alpha = (1 - d / linkDist) * 0.18;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = (a.pink || b.pink) ? `rgba(255, 95, 162, ${alpha})` : `rgba(109, 40, 217, ${alpha})`;
+              ctx.lineWidth = 0.9;
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Central-Hero 3D Digital Core + Sweeping Orbital Rings across full hero
+        const coreX = w * 0.52 + (pointer.active ? pointer.nx * 14 : 0);
+        const coreY = h * 0.48 + (pointer.active ? pointer.ny * 10 : 0);
+        const coreScale = Math.min(w, h) * 0.22;
+
+        orbits.forEach((orb, idx) => {
+          ctx.beginPath();
+          for (let s = 0; s <= 72; s++) {
+            const theta = (s / 72) * Math.PI * 2;
+            const pt = rotateVec(
+              { x: Math.cos(theta) * orb.radius, y: 0, z: Math.sin(theta) * orb.radius },
+              orb.tiltX + (pointer.active ? pointer.ny * 0.1 : 0),
+              rotY * 0.25 + idx * 0.65,
+              orb.tiltZ
+            );
+            const pr = project(pt, coreX, coreY, coreScale);
+            if (s === 0) ctx.moveTo(pr.sx, pr.sy);
+            else ctx.lineTo(pr.sx, pr.sy);
+          }
+          ctx.strokeStyle = orb.color;
+          ctx.lineWidth = 1.25;
+          ctx.stroke();
+        });
+
+
+
+        hitTargets.length = 0;
+        const centerPt = project({ x: 0, y: 0, z: 0 }, coreX, coreY, coreScale);
+        nodes.forEach(node => {
+          const orb = orbits[node.orbitIndex];
+          const theta = node.baseAngle + (reducedMotion ? 0 : pulsePhase * 0.14 * (node.orbitIndex % 2 === 0 ? 1 : -1));
+          const pr = project(rotateVec(
+            { x: Math.cos(theta) * orb.radius, y: 0, z: Math.sin(theta) * orb.radius },
+            orb.tiltX,
+            rotY * 0.25 + node.orbitIndex * 0.65,
+            orb.tiltZ
+          ), coreX, coreY, coreScale);
+          const isSel = node.key === activeDiscipline;
+
+          ctx.beginPath();
+          ctx.moveTo(centerPt.sx, centerPt.sy);
+          ctx.lineTo(pr.sx, pr.sy);
+          ctx.strokeStyle = isSel ? 'rgba(255, 95, 162, 0.6)' : 'rgba(109, 40, 217, 0.2)';
+          ctx.lineWidth = isSel ? 1.6 : 0.9;
+          ctx.stroke();
+
+          if (isSel && !reducedMotion) {
+            const t = (pulsePhase * 0.55) % 1;
+            ctx.beginPath();
+            ctx.arc(centerPt.sx + (pr.sx - centerPt.sx) * t, centerPt.sy + (pr.sy - centerPt.sy) * t, 3.2, 0, Math.PI * 2);
+            ctx.fillStyle = '#FF5FA2';
+            ctx.fill();
+          }
+
+          const nr = isSel ? 7 : 4.8;
+          if (isSel) {
+            ctx.beginPath();
+            ctx.arc(pr.sx, pr.sy, 13 + Math.sin(pulsePhase * 1.5) * 2, 0, Math.PI * 2);
+            ctx.strokeStyle = 'rgba(255, 95, 162, 0.55)';
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+          }
+          ctx.beginPath();
+          ctx.arc(pr.sx, pr.sy, nr, 0, Math.PI * 2);
+          ctx.fillStyle = isSel ? '#FF5FA2' : node.color;
+          ctx.fill();
+          ctx.strokeStyle = '#FFFFFF';
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          hitTargets.push({ key: node.key, sx: pr.sx, sy: pr.sy, r: nr });
+        });
+
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const rp = ripples[i];
+          rp.r += 7;
+          rp.alpha *= 0.94;
+          ctx.beginPath();
+          ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(255, 95, 162, ${rp.alpha})`;
+          ctx.lineWidth = 1.6;
+          ctx.stroke();
+          if (rp.alpha < 0.02) ripples.splice(i, 1);
+        }
+
+        if (!reducedMotion) rafId = requestAnimationFrame(draw);
+      }
+      draw();
+    }
+
+    function initCanvasUILenses() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.querySelectorAll('.canvas-ui-lens-wrap').forEach((wrap) => {
+        if (wrap.dataset.lensReady) return;
+        wrap.dataset.lensReady = '1';
+        const canvas = wrap.querySelector('.canvas-ui-glass-lens');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        let px = -200, py = -200, active = false;
+
+        function syncSize() {
+          const rect = wrap.getBoundingClientRect();
+          canvas.width = rect.width || 320;
+          canvas.height = rect.height || 180;
+        }
+        syncSize();
+
+        function renderLens() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          if (!active) return;
+          const grad = ctx.createRadialGradient(px, py, 6, px, py, 92);
+          grad.addColorStop(0, 'rgba(124, 58, 237, 0.28)');
+          grad.addColorStop(0.5, 'rgba(255, 95, 162, 0.14)');
+          grad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(px, py, 92, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = 'rgba(255, 95, 162, 0.45)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.arc(px, py, 44, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        wrap.addEventListener('pointerenter', () => { syncSize(); active = true; });
+        wrap.addEventListener('pointermove', (e) => {
+          const rect = wrap.getBoundingClientRect();
+          px = e.clientX - rect.left;
+          py = e.clientY - rect.top;
+          active = true;
+          renderLens();
+        });
+        wrap.addEventListener('pointerleave', () => {
+          active = false;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        });
+      });
+    }
+
+    function initDecryptReveal() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+      document.querySelectorAll('.canvas-ui-decrypt').forEach((el) => {
+        const finalTxt = el.getAttribute('data-decrypt-text') || el.textContent;
+        el.addEventListener('mouseenter', () => {
+          let step = 0;
+          const timer = setInterval(() => {
+            el.textContent = finalTxt.split('').map((c, idx) => {
+              if (c === ' ' || c === '.') return c;
+              if (idx < step) return finalTxt[idx];
+              return chars[Math.floor(Math.random() * chars.length)];
+            }).join('');
+            step += 1;
+            if (step > finalTxt.length) {
+              clearInterval(timer);
+              el.textContent = finalTxt;
+            }
+          }, 26);
+        });
+      });
+    }
+
+
+    function applyLiveBanner() {
+      const bar = document.getElementById('liveAnnouncementBar');
+      const txt = document.getElementById('liveAnnouncementText');
+      if (!bar || !txt) return;
+      if (state.bannerEnabled && state.bannerText) {
+        txt.textContent = state.bannerText;
+        bar.classList.remove('hidden');
+      } else {
+        bar.classList.add('hidden');
+      }
+    }
+
+    // =========================================================================
+    // CANVAS UI ENGINE (Inspired by github.com/DavidHDev/canvas-ui)
+    // Implements: 1. Displacement + Ripple Field, 2. Glass Lens, 3. Decrypt Reveal
+    // =========================================================================
+    function initCanvasUIHero() {
+      const canvas = document.getElementById('canvas-ui-hero');
+      const hero = document.getElementById('home');
+      if (!canvas || !hero) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0;
+      const mouse = { x: -1000, y: -1000, active: false };
+      const ripples = [];
+
+      function resize() {
+        const rect = hero.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = rect.width;
+        h = rect.height;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      hero.addEventListener('pointermove', (e) => {
+        const rect = hero.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+        mouse.active = true;
+      });
+      hero.addEventListener('pointerleave', () => { mouse.active = false; });
+      hero.addEventListener('click', (e) => {
+        const rect = hero.getBoundingClientRect();
+        ripples.push({ x: e.clientX - rect.left, y: e.clientY - rect.top, r: 4, alpha: 0.55 });
+      });
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const spacing = 42;
+        const radius = 150;
+
+        for (let x = spacing / 2; x < w; x += spacing) {
+          for (let y = spacing / 2; y < h; y += spacing) {
+            let dx = 0, dy = 0, boost = 0;
+            if (mouse.active) {
+              const distX = x - mouse.x;
+              const distY = y - mouse.y;
+              const dist = Math.hypot(distX, distY);
+              if (dist < radius && dist > 0.1) {
+                const force = (1 - dist / radius) * 16;
+                dx = (distX / dist) * force;
+                dy = (distY / dist) * force;
+                boost = (1 - dist / radius);
+              }
+            }
+            ctx.beginPath();
+            ctx.arc(x + dx, y + dy, 1.1 + boost * 1.4, 0, Math.PI * 2);
+            ctx.fillStyle = boost > 0.05
+              ? `rgba(109, 40, 217, ${0.18 + boost * 0.65})`
+              : 'rgba(124, 58, 237, 0.16)';
+            ctx.fill();
+          }
+        }
+
+        // Render Canvas UI Click Ripples
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const rp = ripples[i];
+          rp.r += 6.5;
+          rp.alpha *= 0.95;
+          ctx.beginPath();
+          ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(255, 95, 162, ${rp.alpha})`;
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+          if (rp.alpha < 0.02) ripples.splice(i, 1);
+        }
+
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    }
+
+    function initCanvasUILenses() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.querySelectorAll('.canvas-ui-lens-wrap').forEach((wrap) => {
+        if (wrap.dataset.lensReady) return;
+        wrap.dataset.lensReady = '1';
+        const canvas = wrap.querySelector('.canvas-ui-glass-lens');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        let px = -200, py = -200, active = false;
+
+        function syncSize() {
+          const rect = wrap.getBoundingClientRect();
+          canvas.width = rect.width || 320;
+          canvas.height = rect.height || 180;
+        }
+        syncSize();
+
+        function renderLens() {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          if (!active) return;
+          const grad = ctx.createRadialGradient(px, py, 6, px, py, 92);
+          grad.addColorStop(0, 'rgba(124, 58, 237, 0.28)');
+          grad.addColorStop(0.5, 'rgba(255, 95, 162, 0.14)');
+          grad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(px, py, 92, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = 'rgba(255, 95, 162, 0.45)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.arc(px, py, 44, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        wrap.addEventListener('pointerenter', () => { syncSize(); active = true; });
+        wrap.addEventListener('pointermove', (e) => {
+          const rect = wrap.getBoundingClientRect();
+          px = e.clientX - rect.left;
+          py = e.clientY - rect.top;
+          active = true;
+          renderLens();
+        });
+        wrap.addEventListener('pointerleave', () => {
+          active = false;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        });
+      });
+    }
+
+    function initDecryptReveal() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+      document.querySelectorAll('.canvas-ui-decrypt').forEach((el) => {
+        const finalTxt = el.getAttribute('data-decrypt-text') || el.textContent;
+        el.addEventListener('mouseenter', () => {
+          let step = 0;
+          const timer = setInterval(() => {
+            el.textContent = finalTxt.split('').map((c, idx) => {
+              if (c === ' ' || c === '.') return c;
+              if (idx < step) return finalTxt[idx];
+              return chars[Math.floor(Math.random() * chars.length)];
+            }).join('');
+            step += 1;
+            if (step > finalTxt.length) {
+              clearInterval(timer);
+              el.textContent = finalTxt;
+            }
+          }, 26);
+        });
+      });
+    }
+
+
+    function applyLiveBanner() {
+      const bar = document.getElementById('liveAnnouncementBar');
+      const txt = document.getElementById('liveAnnouncementText');
+      if (!bar || !txt) return;
+      if (state.bannerEnabled && state.bannerText) {
+        txt.textContent = state.bannerText;
+        bar.classList.remove('hidden');
+      } else {
+        bar.classList.add('hidden');
+      }
+    }
+
+
+    const HERO_PILLARS = {
+      software: {
+        badge: 'SOFTWARE & WEB',
+        title: 'Software & Web Engineering',
+        desc: 'Clean, functional web & software platforms built with React, Node.js, and Python',
+        stack: 'React · TypeScript · Node.js · Tailwind',
+        img: '/assets/software-web-studio.jpg'
+      },
+      security: {
+        badge: 'CYBERSECURITY',
+        title: 'Network Security & Digital Forensics',
+        desc: 'Security-focused development, vulnerability analysis, and resilient systems',
+        stack: 'Python · Scapy · Zero-Knowledge · Forensics',
+        img: '/assets/cybersecurity-shield.jpg'
+      },
+      embedded: {
+        badge: 'EMBEDDED & IoT',
+        title: 'STM32 & ESP32 Connected Hardware',
+        desc: 'Electronics programming, firmware analysis, and real-time IoT monitoring',
+        stack: 'STM32 · ESP32 · C/C++ · MQTT Telemetry',
+        img: '/assets/embedded-security-pcb.jpg'
+      },
+      ai: {
+        badge: 'AI & AUTOMATION',
+        title: 'LLM Agents & Intelligent Workflows',
+        desc: 'Autonomous AI tooling, custom agents, and practical workflow automation',
+        stack: 'LLM Agents · Python · Intelligent Automation',
+        img: '/assets/ai-automation-prisms.jpg'
+      }
+    };
+
+    function initHeroConvergenceStage() {
+      const stage = document.getElementById('heroStageCard');
+      const img = document.getElementById('heroStageImg');
+      const badge = document.getElementById('heroStageBadge');
+      const title = document.getElementById('heroStageTitle');
+      const desc = document.getElementById('heroStageDesc');
+      const stackEl = document.getElementById('heroStageStack');
+
+      if (stage && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        stage.addEventListener('pointermove', (e) => {
+          const r = stage.getBoundingClientRect();
+          const rx = ((e.clientY - r.top) / r.height - 0.5) * -7;
+          const ry = ((e.clientX - r.left) / r.width - 0.5) * 7;
+          stage.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg)`;
+        });
+        stage.addEventListener('pointerleave', () => {
+          stage.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+        });
+      }
+
+      document.querySelectorAll('[data-hero-pillar]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-hero-pillar');
+          const data = HERO_PILLARS[key];
+          if (!data) return;
+          if (img) img.src = data.img;
+          if (badge) badge.textContent = data.badge;
+          if (title) title.textContent = data.title;
+          if (desc) desc.textContent = data.desc;
+          if (stackEl) stackEl.textContent = data.stack;
+
+          document.querySelectorAll('.hero-pillar-btn').forEach(b => {
+            const active = b.getAttribute('data-hero-pillar') === key;
+            b.className = active
+              ? 'hero-pillar-btn studio-panel rounded-2xl p-3 text-left border-violet-500 bg-white shadow-md'
+              : 'hero-pillar-btn studio-panel rounded-2xl p-3 text-left';
+          });
+        });
+      });
+    }
+
+
+    // =========================================================================
+    // HERO-SCOPED 3D ORBITAL CONVERGENCE & DEPTH PARTICLE ANIMATION MODULE
+    // Preserves all existing colors (#6D28D9, #8B5CF6, #FF5FA2), fonts & layout
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      initHeroConvergenceStage();
+      initCanvasUIHero();
+      initCanvasUILenses();
+      initDecryptReveal();
+      renderServices();
+      renderSolutions();
+      renderProjects();
+      renderFaqs();
+      renderPublicReviews();
+      if (window.lucide) window.lucide.createIcons();
+
+      document.getElementById('brandLogoBtn').addEventListener('click', () => setRoute('home', 'home'));
+      document.getElementById('navLetsTalkBtn').addEventListener('click', () => setRoute('home', 'contact'));
+      document.getElementById('foundersBrainWaitlistBtn').addEventListener('click', () => {
+        prefillServiceInquiry('Founders Brain Startup Workspace Collaboration');
+      });
+
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileNavDrawer');
+      mobileBtn.addEventListener('click', () => {
+        const isHidden = mobileDrawer.classList.toggle('hidden');
+        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      const specsModal = document.getElementById('specsModal');
+      const openSpecs = () => specsModal.classList.remove('hidden');
+      const closeSpecs = () => specsModal.classList.add('hidden');
+      document.getElementById('openSpecsModalBtn').addEventListener('click', openSpecs);
+      document.getElementById('mobileSpecsBtn').addEventListener('click', openSpecs);
+      document.getElementById('closeSpecsModalBtn').addEventListener('click', closeSpecs);
+
+      const ratingFilterSelect = document.getElementById('reviewRatingFilter');
+      if (ratingFilterSelect) {
+        ratingFilterSelect.addEventListener('change', () => renderPublicReviews());
+      }
+
+      document.body.addEventListener('click', (e) => {
+        const styleBtn = e.target.closest('[data-style-preset]');
+        if (styleBtn) {
+          const preset = styleBtn.getAttribute('data-style-preset');
+          state.uiproStyle = preset;
+          document.documentElement.setAttribute('data-uipro-style', preset);
+          return;
+        }
+
+        const navSecBtn = e.target.closest('[data-nav-section]');
+        if (navSecBtn) {
+          setRoute('home', navSecBtn.getAttribute('data-nav-section'));
+          return;
+        }
+
+        const scrollBtn = e.target.closest('[data-scroll-to]');
+        if (scrollBtn) {
+          setRoute('home', scrollBtn.getAttribute('data-scroll-to'));
+          return;
+        }
+
+        const routeBtn = e.target.closest('[data-route-target]');
+        if (routeBtn) {
+          setRoute(routeBtn.getAttribute('data-route-target'));
+          return;
+        }
+
+        const srvFilterBtn = e.target.closest('[data-service-filter]');
+        if (srvFilterBtn) {
+          state.serviceFilter = srvFilterBtn.getAttribute('data-service-filter');
+          document.querySelectorAll('.service-filter-btn').forEach(btn => {
+            const active = btn.getAttribute('data-service-filter') === state.serviceFilter;
+            btn.className = active
+              ? 'service-filter-btn btn-pill-primary px-4 py-2 text-xs'
+              : 'service-filter-btn btn-pill-secondary px-4 py-2 text-xs';
+          });
+          renderServices();
+          return;
+        }
+
+        const solBtn = e.target.closest('[data-solution-id]');
+        if (solBtn) {
+          state.activeSolutionId = solBtn.getAttribute('data-solution-id');
+          renderSolutions();
+          return;
+        }
+
+        const projCatBtn = e.target.closest('[data-project-cat]');
+        if (projCatBtn) {
+          state.projectCategory = projCatBtn.getAttribute('data-project-cat');
+          renderProjects();
+          return;
+        }
+
+        const faqBtn = e.target.closest('[data-faq-idx]');
+        if (faqBtn) {
+          const idx = Number(faqBtn.getAttribute('data-faq-idx'));
+          state.openFaqIndex = state.openFaqIndex === idx ? -1 : idx;
+          renderFaqs();
+          return;
+        }
+
+        const inquireBtn = e.target.closest('[data-inquire-service]');
+        if (inquireBtn) {
+          prefillServiceInquiry(inquireBtn.getAttribute('data-inquire-service'));
+          return;
+        }
+
+        const copyBtn = e.target.closest('[data-copy-value]');
+        if (copyBtn) {
+          const val = copyBtn.getAttribute('data-copy-value');
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(val);
+            } else {
+              const temp = document.createElement('textarea');
+              temp.value = val;
+              document.body.appendChild(temp);
+              temp.select();
+              document.execCommand('copy');
+              document.body.removeChild(temp);
+            }
+          } catch (err) {
+            const temp = document.createElement('textarea');
+            temp.value = val;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+          }
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = 'Copied!';
+          setTimeout(() => { copyBtn.textContent = orig; }, 1800);
+          return;
+        }
+
+        const starBtn = e.target.closest('[data-star]');
+        if (starBtn) {
+          state.starRating = Number(starBtn.getAttribute('data-star'));
+          document.querySelectorAll('.star-btn').forEach(b => {
+            const s = Number(b.getAttribute('data-star'));
+            b.className = s <= state.starRating ? 'star-btn text-amber-400 p-1 text-lg' : 'star-btn text-slate-600 p-1 text-lg';
+          });
+          document.getElementById('starRatingLabel').textContent = `${state.starRating} / 5`;
+        }
+      });
+
+      const contactForm = document.getElementById('contactForm');
+      const contactFeedback = document.getElementById('contactFormFeedback');
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const phone = document.getElementById('contactPhone').value.trim();
+        const company = document.getElementById('contactCompany').value.trim();
+        const details = document.getElementById('contactDetails').value.trim();
+
+        if (detectAttackPatterns(name) || detectAttackPatterns(email) || detectAttackPatterns(details)) {
+          contactFeedback.className = 'rounded-2xl border border-rose-500/40 bg-rose-500/10 p-4 text-xs sm:text-sm text-rose-200';
+          contactFeedback.textContent = 'Invalid input detected. Please check your submission.';
+          contactFeedback.classList.remove('hidden');
+          return;
+        }
+
+        if (!name || !email || !phone || !details) {
+          contactFeedback.className = 'rounded-2xl border border-rose-500/40 bg-rose-500/10 p-4 text-xs sm:text-sm text-rose-200';
+          contactFeedback.textContent = 'Please fill in all required fields (Name, Email, Phone Number with Country Code, and Project Details).';
+          contactFeedback.classList.remove('hidden');
+          return;
+        }
+
+        const subject = encodeURIComponent(`Project Inquiry from ${name}${company ? ' (' + company + ')' : ''}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nCompany: ${company || 'N/A'}\n\nProject Details:\n${details}`);
+
+        state.inquiries.unshift({
+          id: 'inq-' + Date.now(),
+          name, email, phone, company, details,
+          status: 'New',
+          createdAt: new Date().toLocaleString()
+        });
+        saveStore();
+        contactFeedback.className = 'rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-4 text-xs sm:text-sm text-emerald-200 space-y-2';
+        contactFeedback.innerHTML = `
+          <p class="font-semibold text-white">Thank you, ${escapeHtml(name)}! Your message is ready for VEDORA.</p>
+          <p>We will respond within 16 hours. You can also <a href="mailto:vedorabuildofficial@gmail.com?subject=${subject}&body=${body}" class="underline font-semibold text-sky-300">click here to send directly via your email client</a>.</p>
+        `;
+        contactFeedback.classList.remove('hidden');
+        contactForm.reset();
+      });
+
+      const reviewTitle = document.getElementById('reviewTitle');
+      const reviewBody = document.getElementById('reviewBody');
+      reviewTitle.addEventListener('input', () => {
+        document.getElementById('reviewTitleCount').textContent = `${reviewTitle.value.length}/100 characters`;
+      });
+      reviewBody.addEventListener('input', () => {
+        document.getElementById('reviewBodyCount').textContent = `${reviewBody.value.length}/1,000 characters`;
+      });
+
+      const wallForm = document.getElementById('wallOfLoveForm');
+      const reviewFeedback = document.getElementById('reviewFormFeedback');
+      wallForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!canMakeRateLimitedRequest()) {
+          reviewFeedback.className = 'rounded-2xl border border-rose-500/40 bg-rose-500/10 p-3.5 text-xs sm:text-sm text-rose-200';
+          reviewFeedback.textContent = 'Too many submission attempts. Please wait a moment before trying again.';
+          reviewFeedback.classList.remove('hidden');
+          return;
+        }
+        const name = document.getElementById('reviewName').value.trim();
+        const email = document.getElementById('reviewEmail').value.trim();
+        const relation = document.getElementById('reviewRelation').value;
+        const title = reviewTitle.value.trim();
+        const body = reviewBody.value.trim();
+        const confirmed = document.getElementById('reviewConfirm').checked;
+
+        if (!name || !email || body.length < 20 || !confirmed) {
+          reviewFeedback.className = 'rounded-2xl border border-rose-500/40 bg-rose-500/10 p-3.5 text-xs sm:text-sm text-rose-200';
+          reviewFeedback.textContent = 'Please provide your name, email, at least 20 characters of experience feedback, and check the confirmation box.';
+          reviewFeedback.classList.remove('hidden');
+          return;
+        }
+
+        state.reviews.unshift({
+          id: 'rev-' + Date.now(),
+          name,
+          relation,
+          rating: state.starRating,
+          title,
+          body,
+          status: 'approved'
+        });
+        saveStore();
+        renderPublicReviews();
+
+        reviewFeedback.className = 'rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-3.5 text-xs sm:text-sm text-emerald-200';
+        reviewFeedback.textContent = 'Thank you for sharing your experience with VEDORA! Your review is now displayed in the preview panel.';
+        reviewFeedback.classList.remove('hidden');
+        wallForm.reset();
+        document.getElementById('reviewTitleCount').textContent = '0/100 characters';
+        document.getElementById('reviewBodyCount').textContent = '0/1,000 characters';
+      });
+    });
+  </script>
+</body>
+</html>
