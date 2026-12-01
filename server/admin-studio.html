@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VEDORA — Private Admin Studio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body class="min-h-screen bg-[#F5F6FA] p-6 sm:p-10 font-sans text-[#1E1038]">
+  <div class="mx-auto max-w-6xl space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-violet-200 pb-4">
+      <div>
+        <span class="rounded-full bg-violet-100 px-3 py-1 text-xs font-semibold text-violet-800">Authenticated &amp; CSRF-Protected</span>
+        <h1 class="mt-2 text-3xl font-bold">VEDORA Private Admin Studio</h1>
+      </div>
+      <button id="logoutBtn" class="rounded-full border border-violet-300 bg-white px-5 py-2 text-xs font-semibold hover:border-pink-400">Sign Out</button>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5 rounded-3xl border border-violet-200 bg-white p-6 space-y-4">
+        <h2 class="text-xl font-bold">Add Project Manually</h2>
+        <form id="addForm" class="space-y-3">
+          <input id="title" required placeholder="Project Title *" class="w-full rounded-2xl border border-violet-200 px-4 py-2.5 text-sm" />
+          <select id="category" class="w-full rounded-2xl border border-violet-200 px-4 py-2.5 text-sm">
+            <option value="CYBERSECURITY">CYBERSECURITY</option>
+            <option value="EMBEDDED SYSTEMS">EMBEDDED SYSTEMS</option>
+            <option value="ARTIFICIAL INTELLIGENCE">ARTIFICIAL INTELLIGENCE</option>
+            <option value="WEB DEVELOPMENT">WEB DEVELOPMENT</option>
+            <option value="AUTOMATION">AUTOMATION</option>
+          </select>
+          <textarea id="description" rows="3" required placeholder="Description *" class="w-full rounded-2xl border border-violet-200 px-4 py-2.5 text-sm"></textarea>
+          <input id="tech" required placeholder="Tech stack (comma separated)" class="w-full rounded-2xl border border-violet-200 px-4 py-2.5 text-sm" />
+          <input id="url" type="url" placeholder="Live / GitHub URL (optional)" class="w-full rounded-2xl border border-violet-200 px-4 py-2.5 text-sm" />
+          <button type="submit" class="w-full rounded-full bg-gradient-to-r from-[#6D28D9] to-[#FF5FA2] py-3 text-sm font-semibold text-white">Save Project</button>
+        </form>
+      </div>
+
+      <div class="lg:col-span-7 space-y-6">
+        <div class="rounded-3xl border border-violet-200 bg-white p-6 space-y-3">
+          <h2 class="text-xl font-bold">Backend Projects</h2>
+          <div id="projectsList" class="space-y-2 text-sm"></div>
+        </div>
+        <div class="rounded-3xl border border-violet-200 bg-white p-6 space-y-3">
+          <h2 class="text-xl font-bold">Contact Inquiries</h2>
+          <div id="inquiriesList" class="space-y-2 text-sm"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    let csrfToken = '';
+
+    async function fetchCsrf() {
+      const res = await fetch('/api/admin/csrf');
+      if (res.ok) {
+        const data = await res.json();
+        csrfToken = data.csrfToken || '';
+      }
+    }
+
+    async function loadData() {
+      if (!csrfToken) await fetchCsrf();
+      const [projs, inqs] = await Promise.all([
+        fetch('/api/projects').then(r => r.json()),
+        fetch('/api/inquiries').then(r => r.json())
+      ]);
+
+      const projEl = document.getElementById('projectsList');
+      projEl.replaceChildren();
+      if (!projs.length) {
+        const p = document.createElement('p');
+        p.className = 'text-slate-400';
+        p.textContent = 'No custom backend projects yet.';
+        projEl.appendChild(p);
+      } else {
+        projs.forEach(item => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between border border-violet-100 rounded-2xl p-3';
+          const info = document.createElement('div');
+          const strong = document.createElement('strong');
+          strong.textContent = item.title;
+          const cat = document.createElement('span');
+          cat.className = 'text-xs text-violet-700 ml-1';
+          cat.textContent = `(${item.category})`;
+          info.append(strong, cat);
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'rounded-full border border-rose-200 px-3 py-1 text-xs text-rose-600';
+          delBtn.textContent = 'Delete';
+          delBtn.addEventListener('click', async () => {
+            await fetch('/api/projects/' + encodeURIComponent(item.id), {
+              method: 'DELETE',
+              headers: { 'X-CSRF-Token': csrfToken }
+            });
+            loadData();
+          });
+          row.append(info, delBtn);
+          projEl.appendChild(row);
+        });
+      }
+
+      const inqEl = document.getElementById('inquiriesList');
+      inqEl.replaceChildren();
+      if (!inqs.length) {
+        const p = document.createElement('p');
+        p.className = 'text-slate-400';
+        p.textContent = 'No inquiries yet.';
+        inqEl.appendChild(p);
+      } else {
+        inqs.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'border border-violet-100 rounded-2xl p-3';
+          const strong = document.createElement('strong');
+          strong.textContent = `${item.name} (${item.email})`;
+          const msg = document.createElement('p');
+          msg.className = 'text-xs text-slate-600 mt-1';
+          msg.textContent = item.details;
+          card.append(strong, msg);
+          inqEl.appendChild(card);
+        });
+      }
+    }
+
+    document.getElementById('addForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      await fetch('/api/projects', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': csrfToken },
+        body: JSON.stringify({
+          title: document.getElementById('title').value,
+          category: document.getElementById('category').value,
+          description: document.getElementById('description').value,
+          tech: document.getElementById('tech').value.split(',').map(s => s.trim()).filter(Boolean),
+          url: document.getElementById('url').value
+        })
+      });
+      e.target.reset();
+      loadData();
+    });
+
+    document.getElementById('logoutBtn').addEventListener('click', async () => {
+      await fetch('/api/admin/logout', { method: 'POST' });
+      window.location.reload();
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
